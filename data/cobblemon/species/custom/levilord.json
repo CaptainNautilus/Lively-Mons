@@ -143,9 +143,6 @@
           "canSwimInWater": true,
           "canBreatheUnderwater": false,
           "canWalkOnWater": true
-        },
-        "walk": {
-          "canWalk": false
         }
       },
           "resting": {
