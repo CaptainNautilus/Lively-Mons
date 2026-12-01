@@ -1,4 +1,4 @@
-{
+({
     onPrepareHit(source, target, move) {
       if (move.category !== "Special" || move.multihit || move.flags["noparentalbond"] || move.flags["charge"] || move.flags["futuremove"] || move.isZ || move.isMax)
         return;
@@ -18,4 +18,4 @@
     flags: {},
     name: "Linked Minds",
     rating: 4.5,
-}
+})

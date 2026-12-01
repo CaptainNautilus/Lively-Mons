@@ -1,0 +1,47 @@
+{
+  "species": "cobblemon:mucullos",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:mucullos_south",
+      "model": "cobblemon:mucullos_south.geo",
+      "texture": "cobblemon:textures/pokemon/mucullos/mucullos_south.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/mucullos/mucullos_south_shiny.png"
+    },
+    {
+      "aspects": [
+        "south-sea"
+      ],
+      "poser": "cobblemon:mucullos_south",
+      "model": "cobblemon:mucullos_south.geo",
+      "texture": "cobblemon:textures/pokemon/mucullos/mucullos_south.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "south-sea"
+      ],
+      "texture": "cobblemon:textures/pokemon/mucullos/mucullos_south_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/mucullos/mucullos_south_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

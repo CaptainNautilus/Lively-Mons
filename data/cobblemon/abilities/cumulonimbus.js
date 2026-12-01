@@ -1,4 +1,4 @@
-{
+({
     onModifySpAPriority: 5,
     onModifySpA(spa, pokemon) {
       if (["sunnyday", "desolateland", "hail", "snow", "raindance", "primordialsea", "sandstorm"].includes(pokemon.effectiveWeather())) {
@@ -14,4 +14,4 @@
     flags: {},
     name: "Cumulonimbus",
     rating: 4
-}
+})

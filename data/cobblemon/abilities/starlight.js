@@ -1,4 +1,4 @@
-{
+({
     onAnyInvulnerabilityPriority: 1,
     onAnyInvulnerability(target, source, move) {
       if (move && source && source.side === this.effectState.target.side && !move.ohko && move.category !== 'Status')
@@ -13,4 +13,4 @@
     flags: {},
     name: "Starlight",
     rating: 4
-}
+})

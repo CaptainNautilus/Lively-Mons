@@ -1,0 +1,212 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 76,
+  "name": "Flopsicle",
+  "primaryType": "ice",
+  "secondaryType": "poison",
+  "maleRatio": 0.5,
+  "height": 10,
+  "weight": 995,
+  "pokedex": [
+    "cobblemon.species.flopsicle.desc"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "aspects": [],
+  "abilities": [
+    "supersweetsyrup",
+    "sweetveil",
+    "h:gooey"
+  ],
+  "eggGroups": [
+    "water_2",
+    "amorphous"
+  ],
+  "baseStats": {
+    "hp": 56,
+    "attack": 65,
+    "defence": 35,
+    "special_attack": 36,
+    "special_defence": 85,
+    "speed": 27
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 1,
+    "speed": 0
+  },
+  "baseExperienceYield": 61,
+  "experienceGroup": "medium_fast",
+  "catchRate": 190,
+  "eggCycles": 20,
+  "baseFriendship": 50,
+  "baseScale": 0.85,
+  "standingEyeHeight": 0.35,
+  "swimmingEyeHeight": 0.35,
+  "hitbox": {
+    "width": 0.8,
+    "height": 0.65,
+    "fixed": false
+  },
+  "behaviour": {
+    "moving": {
+      "swim": {
+        "swimSpeed": 0.1,
+        "canWalkOnWater": true
+      },
+      "walk": {
+        "walkSpeed": 0.15
+      }
+    },
+    "resting": {
+      "canSleep": true,
+      "light": "0-4",
+      "drowsyChance": 0.0333,
+      "rouseChance": 0.0042
+    },
+    "herd": {
+      "maxSize": 2,
+      "toleratedLeaders": [
+        {
+          "pokemon": "flopsicle",
+          "tier": 1
+        },
+        {
+          "pokemon": "scoopreme",
+          "tier": 2
+        }
+      ]
+    },
+    "combat": {
+      "willDefendOwner": true
+    }
+  },
+  "drops": {
+    "amount": 4,
+    "entries": [
+      {
+        "item": "minecraft:snowball",
+        "quantityRange": "0-1"
+      },
+      {
+        "item": "minecraft:sugar",
+        "quantityRange": "0-1"
+      },
+      {
+        "item": "cobblemon:never_melt_ice",
+        "percentage": 2.5
+      },
+      {
+        "item": "cobblemon:pecha_berry",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "moves": [
+    "1:poisongas",
+    "1:rapidspin",
+    "3:tackle",
+    "6:powdersnow",
+    "9:poisontail",
+    "12:icywind",
+    "15:protect",
+    "18:avalanche",
+    "21:flipturn",
+    "24:iceball",
+    "27:irondefense",
+    "30:recover",
+    "33:tripledive",
+    "36:poisonjab",
+    "39:blizzard",
+    "42:gunkshot",
+    "egg:auroraveil",
+    "egg:barrier",
+    "egg:mirrorcoat",
+    "egg:mist",
+    "egg:toxic",
+    "tm:afteryou",
+    "tm:auroraveil",
+    "tm:avalanche",
+    "tm:blizzard",
+    "tm:bodyslam",
+    "tm:bulldoze",
+    "tm:chillingwater",
+    "tm:playrough",
+    "tm:curse",
+    "tm:gunkshot",
+    "tm:endure",
+    "tm:facade",
+    "tm:flash",
+    "tm:frostbreath",
+    "tm:gyroball",
+    "tm:hail",
+    "tm:iceball",
+    "tm:icebeam",
+    "tm:sludgewave",
+    "tm:icespinner",
+    "tm:iciclespear",
+    "tm:icywind",
+    "tm:acidarmor",
+    "tm:protect",
+    "tm:raindance",
+    "tm:rest",
+    "tm:rockpolish",
+    "tm:rockslide",
+    "tm:rocksmash",
+    "tm:crosspoison",
+    "tm:safeguard",
+    "tm:sleeptalk",
+    "tm:snowscape",
+    "tm:stoneedge",
+    "tm:strength",
+    "tm:substitute",
+    "tm:poisonjab",
+    "tm:terablast",
+    "tutor:afteryou",
+    "tutor:bulldoze",
+    "tutor:iceball",
+    "tutor:icebeam",
+    "tutor:iceball",
+    "tutor:icywind",
+    "tutor:irondefense",
+    "tutor:rest",
+    "tutor:rockslide",
+    "tutor:belch",
+    "tutor:sleeptalk",
+    "tutor:stoneedge",
+    "legacy:attract",
+    "legacy:confide",
+    "legacy:doubleteam",
+    "legacy:flashcannon",
+    "legacy:frustration",
+    "legacy:hiddenpower",
+    "legacy:return",
+    "legacy:round",
+    "legacy:secretpower",
+    "legacy:snore",
+    "legacy:surf",
+    "legacy:swagger",
+    "legacy:waterpulse"
+  ],
+  "evolutions": [
+    {
+      "id": "flopsicle_scoopreme",
+      "variant": "level_up",
+      "result": "scoopreme",
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "bodyslam"
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 37
+        }
+      ]
+    }
+  ]
+}

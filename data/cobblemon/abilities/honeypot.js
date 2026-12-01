@@ -1,4 +1,4 @@
-{
+({
     onResidualOrder: 28,
     onResidualSubOrder: 2,
     onResidual(pokemon) {
@@ -13,4 +13,4 @@
     flags: {},
     name: "Honeypot",
     rating: 4.5
-}
+})

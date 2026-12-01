@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 100,
     basePower: 50,
     category: "Special",
@@ -13,4 +13,4 @@
     target: "normal",
     type: "Flying",
     contestType: "Clever"
-}
+})

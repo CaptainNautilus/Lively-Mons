@@ -1,0 +1,47 @@
+{
+  "species": "cobblemon:muccudon",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:muccudon_south",
+      "model": "cobblemon:muccudon_south.geo",
+      "texture": "cobblemon:textures/pokemon/muccudon/muccudon_south.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/muccudon/muccudon_south_shiny.png"
+    },
+    {
+      "aspects": [
+        "south-sea"
+      ],
+      "poser": "cobblemon:muccudon_south",
+      "model": "cobblemon:muccudon_south.geo",
+      "texture": "cobblemon:textures/pokemon/muccudon/muccudon_south.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "south-sea"
+      ],
+      "texture": "cobblemon:textures/pokemon/muccudon/muccudon_south_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/muccudon/muccudon_south_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

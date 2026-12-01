@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 100,
     basePower: 30,
     category: "Special",
@@ -12,4 +12,4 @@
     target: "normal",
     type: "Electric",
     contestType: "Clever"
-}
+})

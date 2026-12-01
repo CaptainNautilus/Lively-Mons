@@ -1,4 +1,4 @@
-{
+({
 onAnyTryHit(target, source, move) {
 	if (!move.flags['sound']) return;
 
@@ -17,4 +17,4 @@ onAnyTryHit(target, source, move) {
 	flags: {breakable: 1},
 	name: "Acoustics",
 	rating: 3.5
-}
+})

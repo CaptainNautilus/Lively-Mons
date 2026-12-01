@@ -1,0 +1,179 @@
+{
+  "nationalPokedexNumber": 37,
+  "name": "Otamibbon",
+  "primaryType": "normal",
+  "maleRatio": 0.5,
+  "height": 20,
+  "weight": 828,
+  "pokedex": [
+    "cobblemon.species.otamibbon.desc"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "aspects": [],
+  "abilities": [
+    "harmonicbacking"
+  ],
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 80,
+    "attack": 40,
+    "defence": 70,
+    "special_attack": 100,
+    "special_defence": 80,
+    "speed": 120
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  },
+  "baseExperienceYield": 172,
+  "experienceGroup": "slow",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "baseFriendship": 50,
+  "shoulderMountable": true,
+  "baseScale": 0.9,
+  "standingEyeHeight": 0.775,
+  "swimmingEyeHeight": 0.775,
+  "hitbox": {
+    "width": 0.65,
+    "height": 1,
+    "fixed": false
+  },
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "cobblemon:throat_spray",
+        "percentage": 5.0
+      },
+      {
+        "item": "cobblemon:nanab_berry",
+        "percentage": 5.0
+      }
+    ]
+  },
+  "moves": [
+    "1:perishsong",
+    "1:taunt",
+    "1:echoedvoice",
+    "1:confide",
+    "5:scratch",
+    "9:screech",
+    "13:sing",
+    "17:furyattack",
+    "29:round",
+    "33:mimic",
+    "37:hypervoice",
+    "41:helpinghand",
+    "45:uproar",
+    "49:synchronoise",
+    "50:boomburst",
+    "egg:roar",
+    "egg:supersonic",
+    "tm:aerialace",
+    "tm:agility",
+    "tm:partingshot",
+    "tm:confide",
+    "tm:followme",
+    "tm:lastresort",
+    "tm:echoedvoice",
+    "tm:encore",
+    "tm:endure",
+    "tm:facade",
+    "tm:boomburst",
+    "tm:seedbomb",
+    "tm:growl",
+    "tm:heatwave",
+    "tm:hypervoice",
+    "tm:mudslap",
+    "tm:nastyplot",
+    "tm:nightshade",
+    "tm:thunderwave",
+    "tm:partingshot",
+    "tm:foulplay",
+    "tm:protect",
+    "tm:raindance",
+    "tm:rest",
+    "tm:roleplay",
+    "tm:helpinghand",
+    "tm:round",
+    "tm:knockoff",
+    "tm:sleeptalk",
+    "tm:batonpass",
+    "tm:substitute",
+    "tm:sunnyday",
+    "tm:endeavor",
+    "tm:taunt",
+    "tm:terablast",
+    "tm:thief",
+    "tm:torment",
+    "tm:grassknot",
+    "tm:uproar",
+    "tm:uturn",
+    "tm:workup",
+    "tutor:aerialace",
+    "tutor:partingshot",
+    "tutor:followme",
+    "tutor:lastresort",
+    "tutor:heatwave",
+    "tutor:hypervoice",
+    "tutor:mudslap",
+    "tutor:thunderwave",
+    "tutor:rest",
+    "tutor:roleplay",
+    "tutor:helpinghand",
+    "tutor:knockoff",
+    "tutor:sleeptalk",
+    "tutor:endeavor",
+    "tutor:grassknot",
+    "tutor:uproar",
+    "legacy:attract",
+    "legacy:captivate",
+    "legacy:doubleteam",
+    "legacy:frustration",
+    "legacy:hiddenpower",
+    "legacy:naturalgift",
+    "legacy:powershift",
+    "legacy:return",
+    "legacy:secretpower",
+    "legacy:snore",
+    "legacy:swagger",
+    "legacy:swift",
+    "legacy:toxic"
+  ],
+  "evolutions": [],
+  "behaviour": {
+    "herd": {
+      "maxSize": 7,
+      "toleratedLeaders": [
+        {
+          "pokemon": "otamibbon",
+          "tier": 1
+        }
+      ]
+    },
+    "moving": {
+      "swim": {
+        "avoidsWater": true
+      }
+    },
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": true,
+      "willFlee": false
+    },
+    "resting": {
+      "drowsyChance": 0.0333,
+      "rouseChance": 0.0042
+    }
+  }
+}

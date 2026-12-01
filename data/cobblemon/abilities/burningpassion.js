@@ -1,4 +1,4 @@
-{
+({
     onModifyAtkPriority: 5,
     onModifyAtk(atk, pokemon) {
         let burnedPkmn = 0;
@@ -12,4 +12,4 @@
     flags: {},
     name: "Burning Passion",
     rating: 3.5
-}
+})

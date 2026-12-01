@@ -1,4 +1,4 @@
-{
+({
     onStart(pokemon) {
       let activated = false;
       for (const target of pokemon.adjacentFoes()) {
@@ -16,4 +16,4 @@
     flags: {},
     name: "Apex Predator",
     rating: 3.5
-  }
+})

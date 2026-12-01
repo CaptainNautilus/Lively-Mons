@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 100,
   basePower: 100,
   category: "Special",
@@ -16,4 +16,4 @@
   target: "normal",
   type: "Steel",
   contestType: "Cool"
-}
+})

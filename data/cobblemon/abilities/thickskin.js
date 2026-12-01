@@ -1,4 +1,4 @@
-{
+({
     onTryHit(target, source, move) {
       if (target !== source && move.flags["slicing"]) {
         this.add("-immune", target, "[from] ability: Thick Skin");
@@ -13,4 +13,4 @@
     flags: { breakable: 1 },
     name: "Thick Skin",
     rating: 3.5
-}
+})

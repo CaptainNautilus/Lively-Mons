@@ -1,0 +1,17 @@
+{
+  "portraitScale": 1,
+  "portraitTranslation": [0, 0, 0],
+  "profileScale": 1,
+  "profileTranslation": [0, 0, 0],
+  "rootBone": "muccudon_south",
+  "poses": {
+    "dummy": {
+      "poseName": "standing",
+      "poseTypes": ["NONE","STAND","WALK","PROFILE","PORTRAIT"],
+      "animations": [
+        "q.bedrock('dummy', 'ground_idle')"
+      ],
+      "transformTicks": 10
+    }
+  }
+}

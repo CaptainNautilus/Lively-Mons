@@ -1,0 +1,13 @@
+{
+  "type": "choice",
+  "keys": [
+    "sea_lively"
+  ],
+  "default": "random",
+  "choices": [
+    "north",
+    "south"
+  ],
+  "isAspect": true,
+  "aspectFormat": "{{choice}}-sea"
+}

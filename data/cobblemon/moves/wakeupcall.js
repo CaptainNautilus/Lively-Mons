@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 100,
     basePower: 250,
     category: "Special",
@@ -25,4 +25,4 @@
     target: "allAdjacent",
     type: "Flying",
     contestType: "Clever"
-}
+})

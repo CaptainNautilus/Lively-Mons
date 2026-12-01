@@ -1,0 +1,29 @@
+{
+    "species": "cobblemon:flopsicle",
+    "order": 0,
+    "variations": [
+      {
+        "aspects": [],
+        "poser": "cobblemon:flopsicle",
+        "model": "cobblemon:flopsicle.geo",
+        "texture": "cobblemon:textures/pokemon/flopsicle/flopsicle.png",
+        "layers": []
+      },
+      {
+        "aspects": [ "shiny" ],
+        "texture": "cobblemon:textures/pokemon/flopsicle/flopsicle_shiny.png"
+      },
+      {
+        "aspects": [
+          "alpha_eyes"
+        ],
+        "layers": [
+          {
+            "name": "alpha_eyes",
+            "texture": "cobblemon:textures/pokemon/flopsicle/flopsicle_alpha.png",
+            "emissive": true
+          }
+        ]
+      }
+    ]
+  }

@@ -1,4 +1,4 @@
-{
+({
 	accuracy: true,
     basePower: 0,
     category: "Status",
@@ -15,4 +15,4 @@
     type: "Dark",
     zMove: { boost: { spa: 1 } },
     contestType: "Cool"
-}
+})

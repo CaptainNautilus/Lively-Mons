@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 100,
 		basePower: 40,
 		category: "Physical",
@@ -25,4 +25,4 @@
 		target: "normal",
 		type: "Ghost",
 		contestType: "Tough",
-}
+})

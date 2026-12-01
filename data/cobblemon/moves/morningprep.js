@@ -1,4 +1,4 @@
-{
+({
 	accuracy: true,
   basePower: 0,
   category: "Status",
@@ -19,4 +19,4 @@
   target: "all",
   type: "Grass",
   contestType: "Clever"
-}
+})

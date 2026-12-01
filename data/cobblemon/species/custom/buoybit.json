@@ -1,0 +1,236 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 35,
+  "name": "Buoybit",
+  "primaryType": "water",
+  "maleRatio": 0.5,
+  "height": 5,
+  "weight": 10,
+  "pokedex": [
+    "cobblemon.species.buoybit.desc"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "aspects": [],
+  "abilities": [
+    "lithophonic",
+    "liquidvoice",
+    "h:aftermath"
+  ],
+  "eggGroups": [
+    "water_2"
+  ],
+  "baseStats": {
+    "hp": 31,
+    "attack": 40,
+    "defence": 68,
+    "special_attack": 55,
+    "special_defence": 56,
+    "speed": 30
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 1,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 56,
+  "experienceGroup": "slow",
+  "catchRate": 255,
+  "eggCycles": 20,
+  "baseFriendship": 50,
+  "standingEyeHeight": 0.55,
+  "swimmingEyeHeight": 0.45,
+  "baseScale": 1,
+  "hitbox": {
+    "width": 0.6,
+    "height": 0.6,
+    "fixed": false
+  },
+  "behaviour": {
+    "moving": {
+      "walk": {
+        "avoidsLand": true
+      },
+      "swim": {
+        "swimSpeed": 0.25,
+        "canBreatheUnderwater": true
+      }
+    },
+    "resting": {
+      "times": [
+        "any"
+      ],
+      "drowsyChance": 0.0014,
+      "rouseChance": 0.0042
+    },
+    "herd": {
+      "maxSize": 4,
+      "toleratedLeaders": [
+        {
+          "pokemon": "buoybit",
+          "tier": 1
+        },
+        {
+          "pokemon": "pontune",
+          "tier": 2
+        },
+        {
+          "pokemon": "manaphy",
+          "tier": 3
+        }
+      ]
+    },
+    "combat": {
+      "willDefendOwner": true
+    }
+  },
+  "drops": {
+    "amount": 4,
+    "entries": [
+      {
+        "item": "minecraft:cod"
+      },
+      {
+        "item": "minecraft:bone_meal",
+        "percentage": 5.0
+      },
+      {
+        "item": "cobblemon:rindo_berry",
+        "percentage": 2.5
+      },
+      {
+        "item": "cobblemon:throat_spray",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "moves": [
+    "1:bubble",
+    "1:supersonic",
+    "1:watergun",
+    "4:disarmingvoice",
+    "8:sing",
+    "12:bubblebeam",
+    "16:encore",
+    "20:ancientpower",
+    "24:echoedvoice",
+    "28:aquaring",
+    "32:hypervoice",
+    "36:powergem",
+    "40:sparklingaria",
+    "44:boomburst",
+    "48:perishsong",
+    "52:hydropump",
+    "egg:lastrespects",
+    "egg:mist",
+    "egg:poltergeist",
+    "egg:soak",
+    "egg:suckerpunch",
+    "egg:waterpulse",
+    "tm:agility",
+    "tm:amnesia",
+    "tm:blizzard",
+    "tm:bounce",
+    "tm:brine",
+    "tm:hypervoice",
+    "tm:powergem",
+    "tm:chillingwater",
+    "tm:encore",
+    "tm:curse",
+    "tm:dazzlinggleam",
+    "tm:dive",
+    "tm:doubleedge",
+    "tm:sandstorm",
+    "tm:stealthrock",
+    "tm:disarmingvoice",
+    "tm:spikes",
+    "tm:endure",
+    "tm:facade",
+    "tm:wideguard",
+    "tm:flipturn",
+    "tm:hail",
+    "tm:healbell",
+    "tm:hydropump",
+    "tm:icebeam",
+    "tm:icywind",
+    "tm:liquidation",
+    "tm:muddywater",
+    "tm:protect",
+    "tm:poltergeist",
+    "tm:raindance",
+    "tm:rest",
+    "tm:lifedew",
+    "tm:scald",
+    "tm:screech",
+    "tm:curse",
+    "tm:signalbeam",
+    "tm:sleeptalk",
+    "tm:substitute",
+    "tm:suckerpunch",
+    "tm:surf",
+    "tm:boomburst",
+    "tm:terablast",
+    "tm:shadowball",
+    "tm:spite",
+    "tm:sing",
+    "tm:hex",
+    "tm:waterfall",
+    "tm:waterpulse",
+    "tm:whirlpool",
+    "tm:ominouswind",
+    "tutor:bounce",
+    "tutor:powergem",
+    "tutor:dazzlinggleam",
+    "tutor:dive",
+    "tutor:spikes",
+    "tutor:flipturn",
+    "tutor:healbell",
+    "tutor:icebeam",
+    "tutor:icywind",
+    "tutor:liquidation",
+    "tutor:rest",
+    "tutor:lifedew",
+    "tutor:curse",
+    "tutor:signalbeam",
+    "tutor:sleeptalk",
+    "tutor:suckerpunch",
+    "tutor:spite",
+    "tutor:waterpulse",
+    "tutor:ominouswind",
+    "legacy:attract",
+    "legacy:captivate",
+    "legacy:confide",
+    "legacy:doubleteam",
+    "legacy:frustration",
+    "legacy:hiddenpower",
+    "legacy:mimic",
+    "legacy:naturalgift",
+    "legacy:return",
+    "legacy:round",
+    "legacy:secretpower",
+    "legacy:snore",
+    "legacy:swagger",
+    "legacy:toxic"
+  ],
+  "evolutions": [
+    {
+      "id": "buoybit_pontune",
+      "variant": "level_up",
+      "result": "pontune",
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "brine"
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 27
+        }
+      ]
+    }
+  ]
+}

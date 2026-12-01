@@ -1,0 +1,220 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 77,
+  "name": "Scoopreme",
+  "primaryType": "ice",
+  "secondaryType": "poison",
+  "maleRatio": 0.5,
+  "height": 20,
+  "weight": 5050,
+  "pokedex": [
+    "cobblemon.species.scoopreme.desc"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "aspects": [],
+  "abilities": [
+    "supersweetsyrup",
+    "sweetveil",
+    "h:gooey"
+  ],
+  "eggGroups": [
+    "water_2",
+    "amorphous"
+  ],
+  "baseStats": {
+    "hp": 105,
+    "attack": 110,
+    "defence": 46,
+    "special_attack": 44,
+    "special_defence": 184,
+    "speed": 25
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 2,
+    "speed": 0
+  },
+  "baseExperienceYield": 180,
+  "experienceGroup": "medium_fast",
+  "catchRate": 55,
+  "eggCycles": 20,
+  "baseFriendship": 50,
+  "baseScale": 0.8,
+  "standingEyeHeight": 0.4,
+  "swimmingEyeHeight": 0.4,
+  "hitbox": {
+    "width": 1.1,
+    "height": 2.2,
+    "fixed": false
+  },
+  "behaviour": {
+    "moving": {
+      "walk": {
+        "walkSpeed": 0.2
+      },
+      "swim": {
+        "swimSpeed": 0.1,
+        "canWalkOnWater": true
+      }
+    },
+    "resting": {
+      "canSleep": true,
+      "light": "0-4",
+      "drowsyChance": 0.0333,
+      "rouseChance": 0.0042
+    },
+    "herd": {
+      "maxSize": 3,
+      "toleratedLeaders": [
+        {
+          "pokemon": "scoopreme alpha",
+          "tier": 1
+        }
+      ]
+    },
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": true,
+      "willFlee": false
+    }
+  },
+  "drops": {
+    "amount": 6,
+    "entries": [
+      {
+        "item": "minecraft:snowball",
+        "quantityRange": "0-2"
+      },
+      {
+        "item": "minecraft:sugar",
+        "quantityRange": "0-2"
+      },
+      {
+        "item": "cobblemon:never_melt_ice",
+        "percentage": 5.0
+      },
+      {
+        "item": "cobblemon:pecha_berry",
+        "percentage": 5.0
+      }
+    ]
+  },
+  "moves": [
+    "1:skullbash",
+    "1:tackle",
+    "1:poisongas",
+    "1:powdersnow",
+    "1:toxic",
+    "1:rapidspin",
+    "1:bodyslam",
+    "1:wideguard",
+    "9:poisontail",
+    "12:icywind",
+    "15:protect",
+    "18:avalanche",
+    "21:flipturn",
+    "24:iceball",
+    "27:irondefense",
+    "30:recover",
+    "33:tripledive",
+    "36:poisonjab",
+    "41:blizzard",
+    "46:gunkshot",
+    "51:tripleaxel",
+    "egg:auroraveil",
+    "egg:barrier",
+    "egg:mirrorcoat",
+    "egg:mist",
+    "egg:toxic",
+    "tm:afteryou",
+    "tm:auroraveil",
+    "tm:avalanche",
+    "tm:blizzard",
+    "tm:block",
+    "tm:bodypress",
+    "tm:bodyslam",
+    "tm:bulldoze",
+    "tm:chillingwater",
+    "tm:playrough",
+    "tm:curse",
+    "tm:gunkshot",
+    "tm:earthquake",
+    "tm:endure",
+    "tm:facade",
+    "tm:flash",
+    "tm:flashcannon",
+    "tm:frostbreath",
+    "tm:gigaimpact",
+    "tm:gyroball",
+    "tm:hail",
+    "tm:heavyslam",
+    "tm:highhorsepower",
+    "tm:hydropump",
+    "tm:hyperbeam",
+    "tm:iceball",
+    "tm:icebeam",
+    "tm:sludgewave",
+    "tm:icespinner",
+    "tm:iciclespear",
+    "tm:icywind",
+    "tm:irondefense",
+    "tm:ironhead",
+    "tm:protect",
+    "tm:raindance",
+    "tm:rest",
+    "tm:rockpolish",
+    "tm:rockslide",
+    "tm:belch",
+    "tm:crosspoison",
+    "tm:safeguard",
+    "tm:scaryface",
+    "tm:sleeptalk",
+    "tm:snowscape",
+    "tm:stompingtantrum",
+    "tm:stoneedge",
+    "tm:strength",
+    "tm:substitute",
+    "tm:superpower",
+    "tm:surf",
+    "tm:poisonjab",
+    "tm:terablast",
+    "tutor:afteryou",
+    "tutor:block",
+    "tutor:bulldoze",
+    "tutor:gigaimpact",
+    "tutor:highhorsepower",
+    "tutor:hyperbeam",
+    "tutor:iceball",
+    "tutor:icebeam",
+    "tutor:iceball",
+    "tutor:icywind",
+    "tutor:acidarmor",
+    "tutor:ironhead",
+    "tutor:rest",
+    "tutor:rockslide",
+    "tutor:rocksmash",
+    "tutor:sleeptalk",
+    "tutor:stompingtantrum",
+    "tutor:stoneedge",
+    "tutor:superpower",
+    "legacy:attract",
+    "legacy:confide",
+    "legacy:doubleteam",
+    "legacy:frustration",
+    "legacy:hiddenpower",
+    "legacy:return",
+    "legacy:roar",
+    "legacy:round",
+    "legacy:secretpower",
+    "legacy:snore",
+    "legacy:swagger",
+    "legacy:waterpulse"
+  ],
+  "preEvolution": "flopsicle",
+  "evolutions": []
+}

@@ -1,4 +1,4 @@
-{
+({
     onBasePowerPriority: 19,
     onBasePower(basePower, attacker, defender, move) {
       if (move.flags["bullet"]) {
@@ -9,4 +9,4 @@
     flags: {},
     name: "Tactical Strike",
     rating: 3.5
-}
+})

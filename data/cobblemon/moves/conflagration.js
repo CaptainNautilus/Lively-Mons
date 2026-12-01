@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 95,
   basePower: 60,
   category: "Physical",
@@ -18,4 +18,4 @@
     },
   target: "allAdjacentFoes",
   type: "Fire"
-}
+})

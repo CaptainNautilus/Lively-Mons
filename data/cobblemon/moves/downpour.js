@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 100,
     basePower: 75,
     category: "Special",
@@ -14,4 +14,4 @@
     target: "allAdjacentFoes",
     type: "Water",
     contestType: "Tough"
-}
+})

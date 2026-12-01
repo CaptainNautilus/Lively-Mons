@@ -1,0 +1,29 @@
+{
+    "species": "cobblemon:scoopreme",
+    "order": 0,
+    "variations": [
+      {
+        "aspects": [],
+        "poser": "cobblemon:scoopreme",
+        "model": "cobblemon:scoopreme.geo",
+        "texture": "cobblemon:textures/pokemon/scoopreme/scoopreme.png",
+        "layers": []
+      },
+      {
+        "aspects": [ "shiny" ],
+        "texture": "cobblemon:textures/pokemon/scoopreme/scoopreme_shiny.png"
+      },
+      {
+        "aspects": [
+          "alpha_eyes"
+        ],
+        "layers": [
+          {
+            "name": "alpha_eyes",
+            "texture": "cobblemon:textures/pokemon/scoopreme/scoopreme_alpha.png",
+            "emissive": true
+          }
+        ]
+      }
+    ]
+  }

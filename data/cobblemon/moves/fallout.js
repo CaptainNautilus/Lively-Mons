@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 95,
     basePower: 55,
     category: "Special",
@@ -15,4 +15,4 @@
     target: "allAdjacentFoes",
     type: "Poison",
     contestType: "Cool"
-}
+})

@@ -1,4 +1,4 @@
-{
+({
   onStart(pokemon) {
     if (
       pokemon.scaredyCatForme &&
@@ -34,4 +34,4 @@
   flags: { breakable: 1, failroleplay: 1, noreceiver: 1, noentrain: 1, notrace: 1, failskillswap: 1, cantsuppress: 1 },
   name: "Scaredy Cat",
   rating: 3
-}
+})

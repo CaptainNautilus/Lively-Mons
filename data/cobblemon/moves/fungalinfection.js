@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 100,
 	basePower: 75,
 	category: "Physical",
@@ -13,4 +13,4 @@
 	target: "normal",
 	type: "Grass",
 	contestType: "Tough"
-}
+})

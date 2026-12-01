@@ -1,4 +1,4 @@
-{
+({
     name: "Magic Drain",
     onResidualOrder: 28,
     onResidualSubOrder: 2,
@@ -18,4 +18,4 @@
     },
     flags: {},
     rating: 3.5
-}
+})

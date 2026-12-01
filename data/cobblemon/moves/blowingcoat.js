@@ -1,4 +1,4 @@
-{
+({
 	accuracy: 90,
 	basePower: 75,
 	category: "Special",
@@ -15,4 +15,4 @@
     target: "allAdjacentFoes",
 	type: "Ground",
 	contestType: "Cute"
-}
+})
