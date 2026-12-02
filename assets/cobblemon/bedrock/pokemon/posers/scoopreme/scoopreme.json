@@ -1,17 +1,130 @@
 {
-  "portraitScale": 1,
-  "portraitTranslation": [0, 0, 0],
-  "profileScale": 1,
-  "profileTranslation": [0, 0, 0],
+  "portraitScale": 1.6,
+  "portraitTranslation": [-0.3,-0.05,0],
+  "profileScale": 0.54,
+  "profileTranslation": [0,0.9,0],
   "rootBone": "scoopreme",
+  "animations": {
+    "faint": "q.bedrock_primary('scoopreme', 'faint', q.curve('one'))",
+    "cry": "q.bedrock_stateful('scoopreme', 'cry')",
+    "recoil": "q.bedrock_stateful('scoopreme', 'recoil')"
+  },
   "poses": {
-    "dummy": {
-      "poseName": "standing",
-      "poseTypes": ["NONE","STAND","WALK","PROFILE","PORTRAIT"],
+    "battle-standing": {
+      "poseTypes": [ "STAND" ],
+      "isBattle": true,
+      "isTouchingWater": false,
       "animations": [
-        "q.bedrock('dummy', 'ground_idle')"
+        "q.look('stack', 0.15, 0.25)",
+        "q.look('stack_middle', 0.25, 0.1)",
+        "q.look('stack_top', 0.5, 0.1)",
+        "q.bedrock('scoopreme', 'battle_idle')"
       ],
-      "transformTicks": 10
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('scoopreme', 'battle_cry')"
+      },
+      "quirks": [
+        "q.bedrock_quirk('scoopreme', 'blink')",
+        "q.bedrock_quirk('scoopreme', 'blink2')"
+      ]
+    },
+    "standing": {
+      "poseTypes": [ "STAND", "NONE", "PORTRAIT", "PROFILE" ],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "animations": [
+        "q.look('stack', 0.15, 0.25)",
+        "q.look('stack_middle', 0.25, 0.1)",
+        "q.look('stack_top', 0.5, 0.1)",
+        "q.bedrock('scoopreme', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('scoopreme', 'blink')",
+        "q.bedrock_quirk('scoopreme', 'blink2')",
+        "q.bedrock_quirk('scoopreme', 'idle_quirk'), 30, 60, 1)"
+      ]
+    },
+    "walking": {
+      "poseTypes": [ "WALK" ],
+      "isTouchingWater": false,
+      "animations": [
+        "q.look('stack', 0.15, 0.25)",
+        "q.look('stack_middle', 0.25, 0.1)",
+        "q.look('stack_top', 0.5, 0.1)",
+        "q.bedrock('scoopreme', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('scoopreme', 'blink')",
+        "q.bedrock_quirk('scoopreme', 'blink2')"
+      ]
+    },
+    "battle-float": {
+      "poseTypes": [ "STAND", "FLOAT" ],
+      "isBattle": true,
+      "isTouchingWater": true,
+      "animations": [
+        "q.look('stack', 0.15, 0.25)",
+        "q.look('stack_middle', 0.25, 0.1)",
+        "q.look('stack_top', 0.5, 0.1)",
+        "q.bedrock('scoopreme', 'water_battle_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('scoopreme', 'battle_cry')"
+      },
+      "quirks": [
+        "q.bedrock_quirk('scoopreme', 'blink')",
+        "q.bedrock_quirk('scoopreme', 'blink2')"
+      ]
+    },
+    "float": {
+      "poseTypes": [ "STAND", "FLOAT"],
+      "isBattle": false,
+      "isTouchingWater": true,
+      "animations": [
+        "q.look('stack', 0.15, 0.25)",
+        "q.look('stack_middle', 0.25, 0.1)",
+        "q.look('stack_top', 0.5, 0.1)",
+        "q.bedrock('scoopreme', 'water_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('scoopreme', 'blink')",
+        "q.bedrock_quirk('scoopreme', 'blink2')",
+        "q.bedrock_quirk('scoopreme', 'idle_quirk'), 30, 60, 1)"
+      ]
+    },
+    "swim": {
+      "poseTypes": [ "WALK", "SWIM" ],
+      "isTouchingWater": true,
+      "animations": [
+        "q.look('stack', 0.15, 0.25)",
+        "q.look('stack_middle', 0.25, 0.1)",
+        "q.look('stack_top', 0.5, 0.1)",
+        "q.bedrock('scoopreme', 'water_swim')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('scoopreme', 'blink')",
+        "q.bedrock_quirk('scoopreme', 'blink2')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [ "SLEEP" ],
+      "isTouchingWater": false,
+      "animations": [
+        "q.bedrock('scoopreme', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
+    },
+    "water-sleep": {
+      "poseTypes": [ "SLEEP" ],
+      "isTouchingWater": true,
+      "animations": [
+        "q.bedrock('scoopreme', 'water_sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
     }
   }
 }

@@ -229,6 +229,27 @@
     "cobblemon.species.torqueron.name": "Torqueron",
     "cobblemon.species.torqueron.desc1": "Torqueron move across desert dunes by rolling into a massive wheel. The friction on the ground from when they roll is used to heat up Torqueron's body, which they then expend in powerful firey attacks. Some of the fastest Torqueron generate so much heat on the desert dunes that they turn the sand into glass as they blitz through the desert. Torqueron's fast spinning also creates a powerful centrifugal force inside its ring, allowing trainers to float inside while Torqueron travels at full speed.",
 
+    "cobblemon.species.otamibbon.name": "Otamibbon",
+    "cobblemon.species.otamibbon.desc1": "",
+
+    "cobblemon.species.mucullos.name": "Mucullos",
+    "cobblemon.species.mucullos.desc1": "",
+
+    "cobblemon.species.muccudon.name": "Muccudon",
+    "cobblemon.species.muccudon.desc1": "",
+
+    "cobblemon.species.flopsicle.name": "Flopsicle",
+    "cobblemon.species.flopsicle.desc1": "",
+
+    "cobblemon.species.scoopreme.name": "Scoopreme",
+    "cobblemon.species.scoopreme.desc1": "",
+
+    "cobblemon.species.buoybit.name": "Buoybit",
+    "cobblemon.species.buoybit.desc1": "",
+
+    "cobblemon.species.pontune.name": "Pontune",
+    "cobblemon.species.pontune.desc1": "",
+
     "cobblemon.species.budabon.name": "Budabon",
     "cobblemon.species.budabon_kanto.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its vibrant color and agitated temperament.",
     "cobblemon.species.budabon_johto.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its delayed reactions and relaxed temperament.",
@@ -301,6 +322,12 @@
 
     "cobblemon.ability.scaredycat": "Scaredy Cat",
     "cobblemon.ability.scaredycat.desc": "The first time this Pokémon would faint in battle, it alternates its form and restores 50% of its HP.",
+
+    "cobblemon.ability.harmonicbacking": "Harmonic Backing",
+    "cobblemon.ability.harmonicbacking.desc": "Powers up the Sound-based moves of the Pokémon and its allies.",
+
+    "cobblemon.ability.lithophonic": "Lithophonic",
+    "cobblemon.ability.lithophonic.desc": "Sound-based moves become Rock-type moves.",
 
 
 

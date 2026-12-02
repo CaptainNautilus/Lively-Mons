@@ -116,7 +116,7 @@
     "moving": {
       "swim": {
         "canBreatheUnderwater": true,
-        "swimSpeed": "0.2"
+        "swimSpeed": 0.2
       },
       "walk": {
         "avoidsLand": true,
@@ -124,6 +124,8 @@
       }
     },
     "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
       "times": [
         "any"
       ],

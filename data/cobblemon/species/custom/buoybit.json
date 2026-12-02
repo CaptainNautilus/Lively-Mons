@@ -61,6 +61,8 @@
       }
     },
     "resting": {
+      "canSleep": true,
+      "willSleepOnBed": true,
       "times": [
         "any"
       ],

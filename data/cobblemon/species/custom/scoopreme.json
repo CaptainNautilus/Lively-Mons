@@ -45,8 +45,8 @@
   "eggCycles": 20,
   "baseFriendship": 50,
   "baseScale": 0.8,
-  "standingEyeHeight": 0.4,
-  "swimmingEyeHeight": 0.4,
+  "standingEyeHeight": 0.9,
+  "swimmingEyeHeight": 0.9,
   "hitbox": {
     "width": 1.1,
     "height": 2.2,
@@ -55,15 +55,15 @@
   "behaviour": {
     "moving": {
       "walk": {
-        "walkSpeed": 0.2
+        "walkSpeed": 0.15
       },
       "swim": {
-        "swimSpeed": 0.1,
         "canWalkOnWater": true
       }
     },
     "resting": {
       "canSleep": true,
+      "willSleepOnBed": false,
       "light": "0-4",
       "drowsyChance": 0.0333,
       "rouseChance": 0.0042
@@ -119,7 +119,7 @@
     "18:avalanche",
     "21:flipturn",
     "24:iceball",
-    "27:irondefense",
+    "27:acidarmor",
     "30:recover",
     "33:tripledive",
     "36:poisonjab",
@@ -162,7 +162,7 @@
     "tm:icespinner",
     "tm:iciclespear",
     "tm:icywind",
-    "tm:irondefense",
+    "tm:bulkup",
     "tm:ironhead",
     "tm:protect",
     "tm:raindance",
@@ -193,7 +193,7 @@
     "tutor:icebeam",
     "tutor:iceball",
     "tutor:icywind",
-    "tutor:acidarmor",
+    "tutor:bulkup",
     "tutor:ironhead",
     "tutor:rest",
     "tutor:rockslide",

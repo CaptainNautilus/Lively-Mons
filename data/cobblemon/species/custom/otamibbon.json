@@ -162,6 +162,9 @@
       ]
     },
     "moving": {
+      "walk": {
+        "walkSpeed": 0.25
+      },
       "swim": {
         "avoidsWater": true
       }
@@ -172,6 +175,8 @@
       "willFlee": false
     },
     "resting": {
+      "canSleep": true,
+      "willSleepOnBed": true,
       "drowsyChance": 0.0333,
       "rouseChance": 0.0042
     }
