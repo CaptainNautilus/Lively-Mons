@@ -215,14 +215,6 @@
 					]
 				},
 				{
-					"name": "locator_seat_1",
-					"parent": "upper_body",
-					"pivot": [0, 18, 5],
-					"locators": {
-						"seat_1": [0, 18, 5]
-					}
-				},
-				{
 					"name": "fin_right",
 					"parent": "upper_body",
 					"pivot": [-8, 11, 0],
@@ -358,6 +350,14 @@
 						{"origin": [-4.5, -0.5, 8], "size": [9, 9, 9], "pivot": [0, 7.5, 12], "rotation": [-157.5, 0, -180], "uv": [66, 96]},
 						{"origin": [-4, 13, 0], "size": [8, 8, 8], "uv": [0, 103]}
 					]
+				},
+				{
+					"name": "locator_seat_1",
+					"parent": "rock",
+					"pivot": [0, 21, 6],
+					"locators": {
+						"seat_1": [0, 21, 6]
+					}
 				},
 				{
 					"name": "rock_lower",

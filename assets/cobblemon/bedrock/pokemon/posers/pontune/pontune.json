@@ -1,17 +1,182 @@
 {
-  "portraitScale": 1,
-  "portraitTranslation": [0, 0, 0],
-  "profileScale": 1,
-  "profileTranslation": [0, 0, 0],
+  "portraitScale": 1.16,
+  "portraitTranslation": [-0.24,0.32,0],
+  "profileScale": 0.45,
+  "profileTranslation": [0,1.1,0],
   "rootBone": "pontune",
+  "firstPersonCameraOffset": {
+    "seat_1": [0, 0.45, 0]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [0, 0.45, 0.5],
+    "seat_1_reverse": [0, 0.45, 0.5]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [0, 0.45, 0.5],
+    "seat_1_reverse": [0, 0.45, 0.5]
+  },
+  "animations": {
+    "faint": "q.bedrock_primary('pontune', 'faint', q.curve('one'))",
+    "cry": "q.bedrock_stateful('pontune', 'cry')",
+    "recoil": "q.bedrock_stateful('pontune', 'recoil')"
+  },
   "poses": {
-    "dummy": {
-      "poseName": "standing",
-      "poseTypes": ["NONE","STAND","WALK","PROFILE","PORTRAIT"],
+    "standing": {
+      "poseTypes": ["STAND", "NONE"],
+      "isTouchingWater": false,
       "animations": [
-        "q.bedrock('dummy', 'ground_idle')"
+        "q.bedrock('pontune', 'ground_idle')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('pontune', 'ride_water_swim')"
+        }
       ],
-      "transformTicks": 10
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('pontune', 'faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('pontune', 'blink')",
+        "q.bedrock_quirk('pontune', 'blink2')",
+        "q.bedrock_quirk('pontune', 'blink3')",
+        "q.bedrock_quirk('pontune', 'blink4')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "isTouchingWater": false,
+      "animations": ["q.bedrock('pontune', 'ground_walk')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('pontune', 'ride_water_swim')"
+        }
+      ],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('pontune', 'faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('pontune', 'blink')",
+        "q.bedrock_quirk('pontune', 'blink2')",
+        "q.bedrock_quirk('pontune', 'blink3')",
+        "q.bedrock_quirk('pontune', 'blink4')"
+      ]
+    },
+    "surfacewater-float": {
+      "poseTypes": ["STAND", "FLOAT", "PORTRAIT", "PROFILE"],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "animations": ["q.bedrock('pontune', 'surfacewater_idle')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('pontune', 'ride_water_swim')"
+        }
+      ],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('pontune', 'water_faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('pontune', 'blink')",
+        "q.bedrock_quirk('pontune', 'blink2')",
+        "q.bedrock_quirk('pontune', 'blink3')",
+        "q.bedrock_quirk('pontune', 'blink4')"
+      ]
+    },
+    "surfacewater-swim": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "animations": ["q.bedrock('pontune', 'surfacewater_swim')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('pontune', 'ride_water_swim')"
+        }
+      ],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('pontune', 'water_faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('pontune', 'blink')",
+        "q.bedrock_quirk('pontune', 'blink2')",
+        "q.bedrock_quirk('pontune', 'blink3')",
+        "q.bedrock_quirk('pontune', 'blink4')"
+      ]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "isUnderWater": true,
+      "animations": ["q.bedrock('pontune', 'water_idle')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('pontune', 'ride_water_swim')"
+        }
+      ],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('pontune', 'water_faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('pontune', 'blink')",
+        "q.bedrock_quirk('pontune', 'blink2')",
+        "q.bedrock_quirk('pontune', 'blink3')",
+        "q.bedrock_quirk('pontune', 'blink4')"
+      ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "isUnderWater": true,
+      "animations": ["q.bedrock('pontune', 'water_swim')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('pontune', 'ride_water_swim')"
+        }
+      ],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('pontune', 'water_faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('pontune', 'blink')",
+        "q.bedrock_quirk('pontune', 'blink2')",
+        "q.bedrock_quirk('pontune', 'blink3')",
+        "q.bedrock_quirk('pontune', 'blink4')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "isTouchingWater": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')",
+        "faint": "q.bedrock_primary('pontune', 'faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.bedrock('pontune', 'sleep')"
+      ]
+    },
+    "surfacewater-sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')",
+        "faint": "q.bedrock_primary('pontune', 'water_faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.bedrock('pontune', 'surfacewater_sleep')"
+      ]
+    },
+    "water-sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "isUnderWater": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')",
+        "faint": "q.bedrock_primary('pontune', 'water_faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.bedrock('pontune', 'water_sleep')"
+      ]
     }
   }
 }

@@ -44,10 +44,10 @@
   "baseFriendship": 50,
   "standingEyeHeight": 0.55,
   "swimmingEyeHeight": 0.45,
-  "baseScale": 1,
+  "baseScale": 1.1,
   "hitbox": {
     "width": 0.6,
-    "height": 0.6,
+    "height": 0.85,
     "fixed": false
   },
   "behaviour": {
@@ -57,7 +57,8 @@
       },
       "swim": {
         "swimSpeed": 0.25,
-        "canBreatheUnderwater": true
+        "canBreatheUnderwater": true,
+        "canWalkOnWater": true
       }
     },
     "resting": {

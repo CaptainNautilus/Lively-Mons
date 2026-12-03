@@ -1,17 +1,125 @@
 {
-  "portraitScale": 1,
-  "portraitTranslation": [0, 0, 0],
-  "profileScale": 1,
-  "profileTranslation": [0, 0, 0],
+  "portraitScale": 2.51,
+  "portraitTranslation": [-0.18, -1.1, 0],
+  "profileScale": 1.12,
+  "profileTranslation": [0, 0.2, 0],
   "rootBone": "buoybit",
+  "animations": {
+    "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))",
+    "recoil": "q.bedrock_stateful('buoybit', 'recoil')"
+  },
   "poses": {
-    "dummy": {
-      "poseName": "standing",
-      "poseTypes": ["NONE","STAND","WALK","PROFILE","PORTRAIT"],
-      "animations": [
-        "q.bedrock('dummy', 'ground_idle')"
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))"
+      },
+      "animations": ["q.bedrock('buoybit', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('buoybit', 'blink')"]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE"],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "animations": ["q.bedrock('buoybit', 'ground_idle')"],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))"
+      },
+      "quirks": ["q.bedrock_quirk('buoybit', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "isTouchingWater": false,
+      "animations": ["q.bedrock('buoybit', 'ground_walk')"],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))"
+      },
+      "quirks": ["q.bedrock_quirk('buoybit', 'blink')"]
+    },
+    "surfacewater-float": {
+      "poseTypes": ["STAND", "FLOAT", "PORTRAIT", "PROFILE"],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "animations": ["q.bedrock('buoybit', 'surfacewater_idle')"],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('buoybit', 'blink')"
+      ]
+    },
+    "surfacewater-swim": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "animations": ["q.bedrock('buoybit', 'surfacewater_swim')"],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))"
+      },
+      "quirks": ["q.bedrock_quirk('buoybit', 'blink')"]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "isUnderWater": true,
+      "animations": ["q.bedrock('buoybit', 'water_idle')"],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('buoybit', 'water_faint', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('buoybit', 'blink')",
+        "q.bedrock_quirk('buoybit', 'quirk')"
+      ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "isUnderWater": true,
+      "animations": ["q.bedrock('buoybit', 'water_swim')"],
+      "namedAnimations": {
+        "faint": "q.bedrock_primary('buoybit', 'water_faint', q.curve('one'))"
+      },
+      "quirks": ["q.bedrock_quirk('buoybit', 'blink')"]
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
       ],
-      "transformTicks": 10
+      "isTouchingWater": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')",
+        "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.bedrock('buoybit', 'sleep')"
+      ]
+    },
+    "surfacewater-sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')",
+        "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.bedrock('buoybit', 'surfacewater_sleep')"
+      ]
+    },
+    "water-sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "isUnderWater": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')",
+        "faint": "q.bedrock_primary('buoybit', 'water_faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.bedrock('buoybit', 'water_sleep')"
+      ]
     }
   }
 }
