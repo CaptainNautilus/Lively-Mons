@@ -3,7 +3,7 @@
     "cobblemon.species.anglerine.desc1": "This Pokémon lures it prey close with the two bulbs on its head. It also seems these bulbs also work as an extra set of eyes.",
 
     "cobblemon.species.seibat.name": "Seibat",
-    "cobblemon.species.seibat.desc1": "An ancient civilization created statues to ward off deadly spirits. When this ancient civilization fell, the spirits of its citizens possessed the statues and became Seibat. Beacuse of this, Seibat are found around the remains of this ancient civilization.",
+    "cobblemon.species.seibat.desc1": "An ancient civilization created statues to ward off deadly spirits. When this ancient civilization fell, the spirits of its citizens possessed the statues and became Seibat.",
 
     "cobblemon.species.frostnatch.name": "Frostnatch",
     "cobblemon.species.frostnatch.desc1": "Frostnatch search for ice crystals to add to its feather coat. Frostnatch are very territorial and often get into fights with other Pokémon.",
@@ -18,10 +18,10 @@
     "cobblemon.species.eggward.desc1": "Eggwards are a very dull species of Pokémon, so much that they don't even know how to fully break out of their egg. While their egg can protect them from predators, it is also very cumbersome and causes them to trip on themselves frequently.",
 
     "cobblemon.species.voltite.name": "Voltite",
-    "cobblemon.species.voltite.desc1": "After being freed from their egg, Voltite have a lot of pent up energy to burn which they use to run at quick speeds. While Voltite lose their clumsiness on evolution, their dimwitted nature is still there as when this Pokémon is frightened, it sticks its head into the ground, hoping whatever is scaring it dissapears.",
+    "cobblemon.species.voltite.desc1": "After being freed from their egg, Voltite have a lot of pent up energy to burn which they use to run at quick speeds. While Voltite lose their clumsiness on evolution, their dimwitted nature is still there as when this Pokémon is frightened, it sticks its head into the ground, hoping whatever is scaring it disappears.",
 
     "cobblemon.species.ostrike.name": "Ostrike",
-    "cobblemon.species.ostrike.desc1": "When Ostrike runs, its legs move so fast they become a blur. Ostrikes can run so fast the very ground they run on smokes from the kinetic energy. Ostrikes inexplicably have the ability to walk right through a painted tunnel as if it was real. Scientists have zero idea how this could be possible.",
+    "cobblemon.species.ostrike.desc1": "When Ostrike runs, its legs move so fast they become a blur. Ostrike can run so fast the very ground they run on smokes from the kinetic energy. Additionally, Ostrike inexplicably have the ability to walk right through a painted tunnel as if it was real. Scientists are dumbfounded on how this could be possible.",
 
     "cobblemon.species.wailevi.name": "Wailevi",
     "cobblemon.species.wailevi.desc1":"Wailevi's body is made entirely out of clouds, held together by its power to manipulate air. Though it looks like Wailmer, Wailevi is an entirely different species. The resemblance seems to be a coincidental result of environmental adaptation.",
@@ -30,13 +30,13 @@
     "cobblemon.species.levilord.desc1": "Levilord are gentle giants, not hurting anything unless it considers it a threat to the mountain it lives on. Though this Pokémon was once thought to be a regional form of Wailord, recent research shows Levilord actually diverged from a common ancestor with Swirlix around 50 million years ago.",
 
     "cobblemon.species.dollamb.name": "Dollamb",
-    "cobblemon.species.dollamb.desc1": "Dollamb at first seems to be an average Pokémon but the cells in its body multiply at much faster rate than any other Pokémon. Its cells also are also very reactive to ionizing radiation and multiply even faster when next to radioative materials like redstone. Dollamb also seem to strongly react to other nearby poison type Pokémon.",
+    "cobblemon.species.dollamb.desc1": "Dollamb at first seems to be an average Pokémon but the cells in its body multiply at much faster rate than any other Pokémon. Its cells also are also very reactive to ionizing radiation and multiply even faster when next to radioactive materials like redstone. Dollamb also seem to strongly react to other nearby poison type Pokémon.",
 
     "cobblemon.species.folly.name": "Folly",
-    "cobblemon.species.folly.desc1": "Folly is the product of Dollamb's cells multiplying so fast a clone is created. It is unclear if the two clones have one consciousness or if they communicate with eachother in a different way but the two clones never leave each other's side. Folly like to consume radioative materials like redstone.",
+    "cobblemon.species.folly.desc1": "Folly is the product of Dollamb's cells multiplying so fast a clone is created. It is unclear if the two clones have one consciousness or if they communicate with each other in a different way but the two clones never leave each other's side. Folly like to consume radioactive materials like redstone.",
 
     "cobblemon.species.moistery.name": "Moistery",
-    "cobblemon.species.moistery.desc1": "This Pokémon was only recently discovered and it is unclear how Moistery evolved as their no signs of it in the fossil record. As time goes on Moistery populations are rising at a rapid rate. Moistery gather together in massive groupings under the full moon, no one knows why this is.",
+    "cobblemon.species.moistery.desc1": "This Pokémon was only recently discovered and it is unclear how Moistery evolved as there are no signs of it in the fossil record. As time goes on Moistery populations are rising at a rapid rate. Moistery gather together in massive groupings under the full moon, no one knows why this is.",
 
     "cobblemon.species.orbiclad.name": "Orbiclad",
     "cobblemon.species.orbiclad.desc1": "For an unknown reason, Orbiclad scan the shores of Earth on nights with a full moon like some sort of scout. They fly off to an unknown location when the full moon sets. Orbiclad are very secretive and put observers of their behaviour to sleep. Some rumors say Orbiclad can even take away people's memories.",
@@ -45,10 +45,10 @@
     "cobblemon.species.xenoster.desc1": "Xenoster seem to come from the very vacuum of space, only landing on earth's shores on nights with a full moon. Xenoster lead legions of Moistery and Orbiclad and often get into fights with other Pokémon. It is unclear what their intentions are.",
 
     "cobblemon.species.ludikappa.name": "Ludikappa",
-    "cobblemon.species.ludikappa.desc1": "Ludikappa are ambush predators that lure travellers deep into bogs with the sweet scent of the flower on its head. When its prey gets too close to the water it drags them down into the deep, never to be seen again. The flower on its head makes a smell so pleasent it is said no one can resist its aroma. For this reason many perfumes use this flower as a part of their recipes.",
+    "cobblemon.species.ludikappa.desc1": "Ludikappa are ambush predators that lure travelers deep into bogs with the sweet scent of the flower on its head. When its prey gets too close to the water it drags them down into the deep, never to be seen again. The flower on its head makes a smell so pleasant it is said no one can resist its aroma. For this reason many perfumes use this flower as a part of their recipes.",
 
     "cobblemon.species.krillcracker.name": "Krillcracker",
-    "cobblemon.species.krillcracker.desc1": "Krillcracker are very mischevious Pokémon and explode in bright colors to scare people and Pokémon alike. Some people enjoy Krillcracker tails as a delicious snack but most people find them too spicy for their taste.",
+    "cobblemon.species.krillcracker.desc1": "Krillcracker are very mischievous Pokémon and explode in bright colors to scare people and Pokémon alike. Some people enjoy Krillcracker tails as a delicious snack but most people find them too spicy for their taste.",
 
     "cobblemon.species.shiboom.name": "Shiboom",
     "cobblemon.species.shiboom.desc1": "Shiboom can fly with extreme speed and agility. Every year in a far off region, the Shiboom festival draws in tourists to watch many Shiboom fly through the sky with colorful trails and explode with stunning choreography.",
@@ -57,7 +57,7 @@
     "cobblemon.species.fossoil.desc1": "Fossoil are created from the decomposed fossils of ancient Pokémon, taking millions of years to form. The black goop on Fossoil's body is very flammable and can be used to power industrial machinery.",
 
     "cobblemon.species.petrolisk.name": "Petrolisk",
-    "cobblemon.species.petrolisk.desc1": "Because Petrolisk takes millions of years to form from fossils and people used to hunt it for its oil, many fear that Petrolisk could soon become an endangered Pokémon. The Unova region harvests a lot of Petrolisk oil to power the region's many machines. This mass burning of Petrolisk oil is also rapidy heating up the atmosphere.",
+    "cobblemon.species.petrolisk.desc1": "Because Petrolisk takes millions of years to form from fossils and people used to hunt it for its oil, many fear that Petrolisk could soon become an endangered Pokémon. The Unova region harvests a lot of Petrolisk oil to power the region's many machines. This mass burning of Petrolisk oil is also rapidly heating up the atmosphere.",
 
     "cobblemon.species.potdary.name": "Potdary",
     "cobblemon.species.potdary.desc1": "Even though this Pokémon lives in arid deserts, it can swim surprising distances. Some sailors claim to have found Potdary swimming as far as 4 miles out from land. Potdary's body is incredibly buoyant, making it near impossible for Potdary to sink.",
@@ -66,16 +66,16 @@
     "cobblemon.species.vasaddle.desc1": "Vasaddle are very territorial and will bombard anything in a 10 foot radius with rocks launched from the pot shaped humps on its back. Sometimes Vasaddle swim out long distances just to get into fights with wild Sharpedo.",
 
     "cobblemon.species.mortaraid.name": "Mortaraid",
-    "cobblemon.species.mortaraid.desc1": "Mortaraid were used by humans in old wars, which dwindled their population. Mortaraid protect their young by firing rocks from its back, bombarding any agressors with boulders and highly pressurized water.",
+    "cobblemon.species.mortaraid.desc1": "Mortaraid were used by humans in old wars, which dwindled their population. Mortaraid protect their young by firing rocks from its back, bombarding any aggressors with boulders and highly pressurized water.",
 
     "cobblemon.species.citrillume.name": "Citrillume",
-    "cobblemon.species.citrillume.desc1": "Citrillume likes to eat nectar from Bellosm and in exchange it protects the Bellosm from bug types. Every time Citrillume flaps its wings its heart beats and if it stops flapping its wings, its heart stops beating. This is similar to Spoink and its jumping. Scientists have no clue why this is an evolutionary advantage.",
+    "cobblemon.species.citrillume.desc1": "Citrillume likes to eat nectar from Bellossom and in exchange it protects the Bellossom from bug types. Every time Citrillume flaps its wings its heart beats and if it stops flapping its wings, its heart stops beating. This is similar to Spoink and its jumping. Scientists have no clue why this is an evolutionary advantage.",
 
     "cobblemon.species.limonzal.name": "Limonzal",
-    "cobblemon.species.limonzal.desc1": "Limonzal can generate energy by catching wind in their tails. They then store that energy in their heads. Young children commonly make science projects for shcool that explain how Limonzal store their energy.",
+    "cobblemon.species.limonzal.desc1": "Limonzal can generate energy by catching wind in their tails. They then store that energy in their heads. Young children commonly make science projects for school that explain how Limonzal store their energy.",
 
     "cobblemon.species.citrisaurid.name": "Citrisaurid",
-    "cobblemon.species.citrisaurid.desc1": "Citrisaurids were used by cities to mass produce energy. These projects were harsh and dangerous on the Citrisaurids and ended up greatly damaging the Citrisaurid population. Citrisaurid can generate 20 killowatts of energy per hour.",
+    "cobblemon.species.citrisaurid.desc1": "Citrisaurids were used by cities to mass produce energy. These projects were harsh and dangerous on the Citrisaurids and ended up greatly damaging the Citrisaurid population. Citrisaurid can generate 20 kilowatts of energy per hour.",
 
     "cobblemon.species.infernito.name": "Infernito",
     "cobblemon.species.infernito.desc1": "Infernito are very lazy Pokémon and prefer to loaf around instead of listening to their trainer. Many trainers overcome this struggle by encouraging their Infernito with tasty treats.",
@@ -87,7 +87,7 @@
     "cobblemon.species.slacho.desc1": "Slacho live in vast snowy forests which have been deforested by people, devastating their population and almost causing their extinction. Slacho are very caring and protect smaller Pokémon around them even, attacking the industrial machinery humans use to cut down their forests to protect their friends. Despite the fierce fighting from Slachos, the size of their homes are still quickly shrinking.",
 
     "cobblemon.species.fungalith.name": "Fungalith",
-    "cobblemon.species.fungalith.desc1": "For most of a Fungalith's lifespan it lives entierly underground. A Fungalith only starts to surface when it reaches maturity and a mushroom grows on its head. Fungalith lure in their prey with the mushroom on their head, ambushing them from the sand.",
+    "cobblemon.species.fungalith.desc1": "For most of a Fungalith's lifespan it lives entirely underground. A Fungalith only starts to surface when it reaches maturity and a mushroom grows on its head. Fungalith lure in their prey with the mushroom on their head, ambushing them from the sand.",
 
     "cobblemon.species.cyclopod.name": "Cyclopod",
     "cobblemon.species.cyclopod.desc1": "When Cyclopod feel threatened, they create a cyclone around them, causing mass-destruction in its vicinity and trapping anything inside the eye of the hurricane. As temperatures rise, Cyclopod become more numerous, causing more cyclones to appear across the globe.",
@@ -108,10 +108,10 @@
     "cobblemon.species.polporos.desc1": "This ancient Pokémon hunted prehistoric Mareanie to protect the coral reefs it lived in. Polporos are very friendly compared to most Pokémon who lived in the distant past.",
 
     "cobblemon.species.spinarift.name": "Spinarift",
-    "cobblemon.species.spinarift.desc1": "This ancient Pokémon got into massive brawls with swarms of prehistoric toxapex in an effort to protect its nest. Spinarift control the temperatures around its nest to help the growth of coral around it. The coral helps protect the nest from predators.",
+    "cobblemon.species.spinarift.desc1": "This ancient Pokémon got into massive brawls with swarms of prehistoric toxapex in an effort to protect its nest. Spinarift control the temperatures around their nests to help the growth of coral around it. The coral helps protect the nest from predators.",
 
     "cobblemon.species.hollorn.name": "Hollorn",
-    "cobblemon.species.hollorn.desc1": "This ancient Pokémon can make a wide variety of sounds using the holes on its horn and body. Because the bodies of Hollorn are entierly made out of bones, Scientists originally thought they made a mistake when resurrecting it.",
+    "cobblemon.species.hollorn.desc1": "This ancient Pokémon can make a wide variety of sounds using the holes on its horn and body. Because the bodies of Hollorn are entirely made out of bones, Scientists originally thought they made a mistake when resurrecting it.",
 
     "cobblemon.species.calciopi.name": "Calciopi",
     "cobblemon.species.calciopi.desc1": "Ancient humans would use the fossils of this Pokémon as instruments. Calciopi use their hollow bodies to create a variety of sounds. These sounds are used to scare predators and communicate with Hollorn and other Calciopi.",
@@ -135,7 +135,7 @@
     "cobblemon.species.linub.desc1": "Linub love to gather in big clumps in people's homes and roll around in massive balls, growing in size as they picking up dust particles and other Linub. While Linub tend to burrow through walls in the houses they live in, many homeowners choose to keep Linub that are in their home because of how cute they are.",
 
     "cobblemon.species.pilolint.name": "Pilolint",
-    "cobblemon.species.pilolint.desc1": "Pilolint are so fuzzy they pick up clumps of dust as they walk around. They would actually do prety well at cleaning houses if they didn't attack anyone who tried to clean the dust off of them. Sometimes Pilolint let Linub hide inside of their coat for protection and warmth.",
+    "cobblemon.species.pilolint.desc1": "Pilolint are so fuzzy they pick up clumps of dust as they walk around. They would actually do pretty well at cleaning houses if they didn't attack anyone who tried to wipe the dust off of them. Sometimes Pilolint let Linub hide inside of their coat for protection and warmth.",
 
     "cobblemon.species.mamolint.name": "Mamolint",
     "cobblemon.species.mamolint.desc1": "Mamolint pick up clumps of dust on their face, resembling a beard. The Mamolint with the biggest dust beards have the highest social status. Mamolint carry groups of Pilolint and Linub inside their mass of fur to protect them.",
@@ -153,7 +153,7 @@
     "cobblemon.species.branchief.desc1": "Branchief protect groups of Canjitsu and teach them how to fight. They commonly get into fights with Sajonin and use their tough skin to outlast them in battle.",
     
     "cobblemon.species.piochio.name": "Piochio",
-    "cobblemon.species.piochio.desc1": "Piochio seem to be mechanical rather than natural. Its engineering is so incredible, however, that their creator must have been a prodigy, with no modern person being able to creating anything close to its craftsmanship.",
+    "cobblemon.species.piochio.desc1": "Piochio seem to be mechanical rather than natural. Its engineering is so incredible, however, that their creator must have been a prodigy. No modern human would be able to create anything close to its craftsmanship.",
    
     "cobblemon.species.thunkoo.name": "Thunkoo",
     "cobblemon.species.thunkoo.desc1": "Thunkoo have an incredible sense of time, crying out at precisely 8:00 at every day, even if they can't see the sky. It is believed Thunkoo are an engineered Pokémon made in a distant time.",
@@ -180,7 +180,7 @@
 
     "cobblemon.species.heracrosspaldea.desc1": "Sanrosan Heracross is very docile and friendly to other Pokémon, even letting smaller Pokémon ride on their back. This form of Heracross love eating acorns and other tree nuts.",
 
-    "cobblemon.species.tropiussanrosa.desc1": "Unlike its Hoennian counterpart, Sanrosan Tropius's immense height mean they can sometimes be confused for real trees. Their height also allow them to scout the treetops of the forests they live in, stopping any forest fires they come across before they get out of hand. Some scientists have made connections between the large height difference of Sanrosan and Heonnian Tropius with that of Alolan and Kantonian Exeggutor.",
+    "cobblemon.species.tropiussanrosa.desc1": "Unlike its Hoennian counterpart, Sanrosan Tropius' immense height mean they can sometimes be confused for real trees. Their height also allow them to scout the treetops of the forests they live in, stopping any forest fires they come across before they get out of hand. Some scientists have made connections between the large height difference of Sanrosan and Heonnian Tropius with that of Alolan and Kantonian Exeggutor.",
 
     "cobblemon.species.sandygastsanrosa.desc1": "Sanrosan Sandygast are meticulous artists, using the chisel on their head to craft their bodies into beautiful sculptures. If someone took the chisel from a Sanrosan Sandygast, it would forever have a grudge against them.",
 
@@ -194,28 +194,28 @@
     "cobblemon.species.chivalrough.desc1": "If a Catertiller gathers enough nectar, it can use specialized chemicals in its saliva to turn sugar into a tough shell, allowing it to evolve into a Chivalrough. Chivalrough use their sugary shell to protect Catertillers from harm, and will fight endlessly to ensure their safety.",
 
     "cobblemon.species.sugareign.name": "Sugareign",
-    "cobblemon.species.sugareign.desc1": "It is said that looking into a Sugareign's eyes can make you inclined to do its bidding. Sugareign tend to rule over small groups of Catertiller and Chivalrough although there are stories of some Sugareign ruling over entire nations of humans. Sugareign love the sweet nectar of Lactarine, and make their subjects collect copius amounts of the sweet substance for them.",
+    "cobblemon.species.sugareign.desc1": "It is said that looking into a Sugareign's eyes can make you inclined to do its bidding. Sugareign tend to rule over small groups of Catertiller and Chivalrough although there are stories of some Sugareign ruling over entire nations of humans. Sugareign love the sweet nectar of Lactarine, and make their subjects collect copious amounts of the sweet substance for them.",
 
     "cobblemon.species.calfresh.name": "Calfresh",
-    "cobblemon.species.calfresh.desc1": "Calfresh are docile creatures that grow flowers resemble milkweed on their head. Calfresh live a quiet life of grazing grass and following its herd. If it finds any kind of injured creature, it will attempt to heal it with the sweet nectar produced from the flowers on its head.",
+    "cobblemon.species.calfresh.desc1": "Calfresh are docile creatures that grow flowers that resemble milkweed on their head. Calfresh live quiet lives of grazing grass and following their herd. If a Calfresh finds any kind of injured creature, it will attempt to heal it with the sweet nectar produced from the flowers on its head.",
 
     "cobblemon.species.lactarine.name": "Lactarine",
     "cobblemon.species.lactarine.desc1": "Lactarine live nomadic lives, traveling long distances to find calm pastures and fresh grass. Lactarine are able to produce a sweet nectar from the flowers on its head, which is coveted by all kinds of Sugareign for its healing properties and delectable taste.",
 
     "cobblemon.species.laprise.name": "Laprise",
-    "cobblemon.species.laprise.desc1": "While Laprise hold a close resemblance to the aquatic Pokémon Lapras, they are much more closely related to ancient bird Pokémon like Archen and Archeops. Essentialy a Living Fossil, Laprise have evolved very little for millions of years due to their absolute domination of jungle canopies, leaving them with no natural predators.",
+    "cobblemon.species.laprise.desc1": "While Laprise hold a close resemblance to the aquatic Pokémon Lapras, they are much more closely related to ancient bird Pokémon like Archen and Archeops. Essentially a Living Fossil, Laprise have evolved very little for millions of years due to their absolute domination of jungle canopies, leaving them with no natural predators.",
 
     "cobblemon.species.nyenlives.name": "Nyenlives",
     "cobblemon.species.nyenlives.desc1": "Though naturally timid, it loves startling passersby by scarily leaping from the cardboard box it is bound to. While most of its victims run away in terror, Nyenlives is happiest when others can't help but laugh at its pranks. Being very playful by nature, Nyenlives enjoy scaring unwary adventurers by emerging suddenly from the cardboard box that it inhabits. Being inside or outside of its box completely shifts its personality from skittishness to mischievousness.",
 
     "cobblemon.species.gruntuff.name": "Gruntuff",
-    "cobblemon.species.gruntuff.desc1": "Gruntuff like to hang around in small groups with strict social hierarchies. To climb their social ladder, Gruntuff bully other Pokémon to steal food, shelter, or anything else they find valuable, which they then share with their group. Trainers of Gruntuff need to be vigilant and strict to make sure that their Gruntuff doesn't end up trying to hurt other Pokémon.",
+    "cobblemon.species.gruntuff.desc1": "Gruntuff hang around in small groups with strict social hierarchies. To climb their social ladder, Gruntuff bully other Pokémon to steal food, shelter, or anything else they find valuable, which they then share with their group. Trainers of Gruntuff need to be vigilant and strict to make sure that their Gruntuff doesn't end up trying to hurt other Pokémon.",
 
     "cobblemon.species.peccareck.name": "Peccareck",
     "cobblemon.species.peccareck.desc1": "Peccareck tend to be incredibly vain and arrogant. They boss around groups of Gruntuff to steal shiny jewelry, which they use to decorate their body. The Peccareck with the most jewelry are the leaders of the group. The only thing Peccareck care about more than their gold is their hair, which they groom obsessively.",
 
     "cobblemon.species.glitchit.name": "Glitchit",
-    "cobblemon.species.glitchit.desc1": "Glitchit are known to mischeviously mess with digital systems. When technology stops working for seemingly no reason, it is likely that a Glitchit is the culprit. The spores that grow on the backs of Glitchit are packed full with DNA. With power from digital systems, Glitchit spores can burst into even more Glitchit, causing a chain reaction. Once a Glitchit made its way into a major power grid, causing a mass outbreak of Glitchit in the area as they reproduced and spread out. Glitchit can gain power by consuming digital systems, and especially like hunting Porygon for this reason.",
+    "cobblemon.species.glitchit.desc1": "When technology stops working for seemingly no reason, it is likely that a Glitchit is the culprit. The spores that grow on the backs of Glitchit are packed full with DNA. With power from digital systems, Glitchit spores can burst into even more Glitchit, causing a chain reaction. Once a Glitchit made its way into a major power grid, causing a mass outbreak of Glitchit in the area as they reproduced and spread out. Glitchit can gain power by consuming digital systems, and especially like hunting Porygon for this reason.",
 
     "cobblemon.species.malarach.name": "Malarach",
     "cobblemon.species.malarach.desc1": "Malarach are powerful commanders that are able to control hoards of Glitchit in mass digital attacks. Because of this ability, Malarach are commonly used by government agencies to attack or infiltrate the digital systems of their targets. Malarach are also known to hunt the Porygon line, consuming their digital code to amplify their own power. Porygon2 with prolonged exposure to Malarach or Glitchit seem to somehow merge their own code with the DNA in the spores growing on Malarach and Glitchit, corrupting themselves.",
@@ -224,31 +224,33 @@
     "cobblemon.species.porygondelta.desc1": "Porygon-Δ (pronounced Porygon-Delta) are even more unstable than their counterpart, Porygon-Z. Porygon-Δ are so unstable that they are constantly in a superposition between the physical and digital worlds at all times. Porygon-Δ have a symbiotic relationship with the spores growing on its back, gaining extra strength from them. Porygon-Δ attack nearby Porygon with the spores on its back to infect them with its virus.",
 
     "cobblemon.species.tumblon.name": "Tumblon",
-    "cobblemon.species.tumblon.desc1": "Tumblon consume fossil fuels like coal and oil in the ground to fuel their powerful bodies. With this energy, they can roll into a wheel and move and breakneck speeds across the desert dunes that they roam. They generate so much heat during their bursts of speed that a firey exhaust comes out of the end of their tail. Treadon can be found racing Varoom, rushing across the desert in a flash of speed.",
+    "cobblemon.species.tumblon.desc1": "Tumblon consume fossil fuels like coal and oil in the ground to fuel their powerful bodies. With this energy, they can roll into a wheel and move and breakneck speeds across the desert dunes that they roam. Their bursts of speed generate so much heat that a fiery exhaust comes out of the end of their tail. Tumblon can be found racing Varoom, rushing across the desert in a flash of speed.",
 
     "cobblemon.species.torqueron.name": "Torqueron",
-    "cobblemon.species.torqueron.desc1": "Torqueron move across desert dunes by rolling into a massive wheel. The friction on the ground from when they roll is used to heat up Torqueron's body, which they then expend in powerful firey attacks. Some of the fastest Torqueron generate so much heat on the desert dunes that they turn the sand into glass as they blitz through the desert. Torqueron's fast spinning also creates a powerful centrifugal force inside its ring, allowing trainers to float inside while Torqueron travels at full speed.",
+    "cobblemon.species.torqueron.desc1": "Torqueron move across desert dunes by rolling into a massive wheel. The friction on the ground from when they roll is used to heat up Torqueron's body, which they then expend in powerful fiery attacks. Some of the fastest Torqueron generate so much heat on the desert dunes that they turn the sand into glass as they blitz through the desert. Torqueron's fast spinning also creates a powerful centrifugal force inside its ring, allowing trainers to float inside while Torqueron travels at full speed.",
 
     "cobblemon.species.otamibbon.name": "Otamibbon",
-    "cobblemon.species.otamibbon.desc1": "",
+    "cobblemon.species.otamibbon.desc": "Otamibbon are incredibly gifted singers, filling the jungles of Sanrosa with their harmonies. When two Otamibbon sing a special duet together, they are bonded for life.",
 
     "cobblemon.species.mucullos.name": "Mucullos",
-    "cobblemon.species.mucullos.desc1": "",
+    "cobblemon.species.mucullos.desc": "While Mucullos look very close to the Pokémon Shellos, this is actually an example of convergent evolution to a similar body type. In reality, Shellos and Mucullos are estimated to have diverged over 100 million years ago.",
+    "cobblemon.species.mucullos-north.desc": "Mucullos also look vastly different in different parts of Sanrosa. While Mucullos found in the North have spiky wing-like structures, Mucullos found in the South have appendages that resemble large, floppy ears.",
 
     "cobblemon.species.muccudon.name": "Muccudon",
-    "cobblemon.species.muccudon.desc1": "",
+    "cobblemon.species.muccudon.desc": "Muccudon are found abundantly in highly polluted oceans, where they can be found eating the trash on large garbage heaps. Because of increased pollution in Sanrosa, Muccudon have become much more common and are now a major ecological threat.",
+    "cobblemon.species.muccudon-north.desc": "While Muccudon used to mostly get their poison from consuming wild Tentacool, because of widespread pollution, they recently have substituted their diet for garbage. Because Tentacool no longer have a common natural predator, Tentacool populations have exploded to dangerous levels.",
 
     "cobblemon.species.flopsicle.name": "Flopsicle",
-    "cobblemon.species.flopsicle.desc1": "",
+    "cobblemon.species.flopsicle.desc": "Flopsicle have very soft and malleable body, causing them to appear as if they are melting. While most people find Flopsicle to be quite ugly, the Pokémon actually has a small, devoted fanbase of people who say that it is so ugly that it wraps around into being cute.",
 
     "cobblemon.species.scoopreme.name": "Scoopreme",
-    "cobblemon.species.scoopreme.desc1": "",
+    "cobblemon.species.scoopreme.desc": "Despite the fact that Scoopreme's poisonous syrup is incredibly dangerous to consume, the aroma that it gives off is world renowned for its fragrance. Some expensive perfumes even use Scoopreme syrup as a base in their formula.",
 
     "cobblemon.species.buoybit.name": "Buoybit",
-    "cobblemon.species.buoybit.desc1": "",
+    "cobblemon.species.buoybit.desc": "When sailors hear an upbeat whistling out on the open sea, they can assume that a Buoybit is nearby. Buoybit use the inflatable sack on their body to peacefully drift on top of the ocean's waves as they use their specialized lips to whistle cheerful tunes.",
 
     "cobblemon.species.pontune.name": "Pontune",
-    "cobblemon.species.pontune.desc1": "",
+    "cobblemon.species.pontune.desc": "The watery apparitions on the backs of Pontune search for lost ships out on the open sea. When a Pontune finds a lost ship, it guides them back to shore with its beautiful, yet haunting music. It is for this reason that Pontune are a beloved Pokémon among sailors.",
 
     "cobblemon.species.budabon.name": "Budabon",
     "cobblemon.species.budabon_kanto.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its vibrant color and agitated temperament.",
@@ -263,15 +265,15 @@
     "cobblemon.species.budabon_paldea.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its emotional outbursts and fearful temperament.",
     "cobblemon.species.budabon_sanrosa.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its sharp spikes and its bold temperament.",
     "cobblemon.species.budabon_lumora.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its nocturnal  ways and whimsical temperament.",
-    "cobblemon.species.budabon_alatia.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its acidic skin and cisfree temperament.",
+    "cobblemon.species.budabon_alatia.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its acidic skin and carefree temperament.",
     "cobblemon.species.budabon_laser.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its glowing skin and cautious temperament.",
-    "cobblemon.species.budabon_jetia.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its tear-inducing skin and mischevious temperament. Some scientists argue that Jetian Budabon isn't a true Budabon because it doesn't resemble a fruit, but these scientists fail to realize how awesome Jetian Budabon is.",
+    "cobblemon.species.budabon_jetia.desc": "Budabon is a very resilient Pokémon, seemingly being found across the world in a variety of forms. Because of how common Budabon is, it was the first documented Pokémon in the original Pokédex, making it Pokémon Number 0. This specific form of Budabon is known for its tear-inducing skin and mischievous temperament. Some scientists argue that Jetian Budabon isn't a true Budabon because it doesn't resemble a fruit, but these scientists fail to realize how awesome Jetian Budabon is.",
 
     "advancements.cobblemon.catch_all_budabon": "From Across the Regions",
     "advancements.cobblemon.catch_all_budabon.description": "Find a Budabon form from every region",
 
     "advancements.cobblemon.catch_all_budabon_including_fakemon": "Fakemon Party",
-    "advancements.cobblemon.catch_all_budabon_including_fakemon.description": "Get every Budabon form, inclduing the ones from Fakemon Regions",
+    "advancements.cobblemon.catch_all_budabon_including_fakemon.description": "Get every Budabon form, including the ones from Fakemon Regions",
 
     "advancements.cobblemon.catch_all_budabon_shiny": "The Garden of Hesperides",
     "advancements.cobblemon.catch_all_budabon_shiny.description": "Get a shiny for every form of Budabon and watch them glitter",
@@ -344,7 +346,7 @@
     "cobblemon.move.downpour.desc": "The user attacks by pelting opposing Pokémon with strong, flowing water from above. When the user knocks out a target with this move, rain is summoned.",
     
     "cobblemon.move.fungalinfection": "Fungal Infection",
-    "cobblemon.move.fungalinfection.desc": "The user contaminates the target with its spores. If the targer was suffering from a non-volatile status condition, it is replaced with sleep.",
+    "cobblemon.move.fungalinfection.desc": "The user contaminates the target with its spores. If the target was suffering from a non-volatile status condition, it is replaced with sleep.",
 
     "cobblemon.move.huntinghour": "Hunting Hour",
     "cobblemon.move.huntinghour.desc": "The user rallies its ally to join its hunt. The target's Special Attack and Special Defence are both raised. This move usually goes first, but cannot be used twice in a row.",
@@ -424,6 +426,12 @@
 
     "cobblemon.ui.pokedex.info.form.nyenlives": "Boxed Form",
     "cobblemon.ui.pokedex.info.form.nyenlives-unboxed": "Unboxed Form",
+
+    "cobblemon.ui.pokedex.info.form.mucullos": "South Sea",
+    "cobblemon.ui.pokedex.info.form.mucullos-north": "North Sea",
+
+    "cobblemon.ui.pokedex.info.form.muccudon": "South Sea",
+    "cobblemon.ui.pokedex.info.form.muccudon-north": "North Sea",
 
     "cobblemon.ui.pokedex.info.form.budabon-kantonian": "Kantonian",
     "cobblemon.ui.pokedex.info.form.budabon-johtonian": "Johtonian",
