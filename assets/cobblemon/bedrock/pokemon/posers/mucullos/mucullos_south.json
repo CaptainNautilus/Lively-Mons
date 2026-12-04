@@ -1,17 +1,47 @@
 {
-  "portraitScale": 1,
-  "portraitTranslation": [0, 0, 0],
-  "profileScale": 1,
-  "profileTranslation": [0, 0, 0],
+  "portraitScale": 1.5,
+  "portraitTranslation": [-0.24, 0.08, 0],
+  "profileScale": 0.61,
+  "profileTranslation": [0, 0.89, 0],
   "rootBone": "mucullos_south",
+  "animations": {
+    "cry": "q.bedrock_stateful('mucullos', 'cry')",
+    "faint": "q.bedrock_primary('mucullos', 'faint', q.curve('one'))",
+    "recoil": "q.bedrock_stateful('mucullos', 'recoil')"
+  },
   "poses": {
-    "dummy": {
-      "poseName": "standing",
-      "poseTypes": ["NONE","STAND","WALK","PROFILE","PORTRAIT"],
-      "animations": [
-        "q.bedrock('dummy', 'ground_idle')"
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
       ],
-      "transformTicks": 10
+      "isBattle": false,
+      "animations": ["q.bedrock('mucullos', 'ground_idle')", "q.look('head')"],
+      "quirks": ["q.bedrock_quirk('mucullos', 'blink')", "q.bedrock_quirk('mucullos', 'quirk')"]
+    },
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.bedrock('mucullos', 'battle_idle')", "q.look('head')"],
+      "quirks": ["q.bedrock_quirk('mucullos', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "animations": [
+        "q.bedrock('mucullos', 'ground_walk')", "q.look('head')"
+      ],
+      "quirks": ["q.bedrock_quirk('mucullos', 'blink')"]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('mucullos', 'sleep')"],
+      "namedAnimations": {"cry": "q.bedrock_stateful('dummy', 'cry')"}
     }
   }
 }
