@@ -5,8 +5,8 @@
   "primaryType": "water",
   "secondaryType": "rock",
   "maleRatio": 0.5,
-  "height": 13,
-  "weight": 300,
+  "height": 21,
+  "weight": 4600,
   "pokedex": [
     "cobblemon.species.pontune.desc"
   ],

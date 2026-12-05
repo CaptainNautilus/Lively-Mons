@@ -5,8 +5,8 @@
   "primaryType": "ice",
   "secondaryType": "poison",
   "maleRatio": 0.5,
-  "height": 20,
-  "weight": 5050,
+  "height": 14,
+  "weight": 625,
   "pokedex": [
     "cobblemon.species.scoopreme.desc"
   ],

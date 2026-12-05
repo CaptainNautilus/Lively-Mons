@@ -5,8 +5,8 @@
   "primaryType": "ice",
   "secondaryType": "poison",
   "maleRatio": 0.5,
-  "height": 10,
-  "weight": 995,
+  "height": 3,
+  "weight": 28,
   "pokedex": [
     "cobblemon.species.flopsicle.desc"
   ],

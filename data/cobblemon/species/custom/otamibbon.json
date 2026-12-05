@@ -3,8 +3,8 @@
   "name": "Otamibbon",
   "primaryType": "normal",
   "maleRatio": 0.5,
-  "height": 20,
-  "weight": 828,
+  "height": 8,
+  "weight": 115,
   "pokedex": [
     "cobblemon.species.otamibbon.desc"
   ],
