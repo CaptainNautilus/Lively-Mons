@@ -14,7 +14,7 @@
     "custom"
   ],
   "aspects": [
-    "south-sea"
+    "south-sea_lively"
   ],
   "abilities": [
     "poisonpoint",
@@ -206,7 +206,7 @@
         "custom"
       ],
       "aspects": [
-        "north-sea"
+        "north-sea_lively"
       ],
       "abilities": [
         "poisontouch",

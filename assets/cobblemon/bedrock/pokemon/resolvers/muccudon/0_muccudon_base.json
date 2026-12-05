@@ -17,7 +17,7 @@
     },
     {
       "aspects": [
-        "south-sea"
+        "south-sea_lively"
       ],
       "poser": "cobblemon:muccudon_south",
       "model": "cobblemon:muccudon_south.geo",
@@ -27,7 +27,7 @@
     {
       "aspects": [
         "shiny",
-        "south-sea"
+        "south-sea_lively"
       ],
       "texture": "cobblemon:textures/pokemon/muccudon/muccudon_south_shiny.png"
     },

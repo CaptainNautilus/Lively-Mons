@@ -3,18 +3,18 @@
   "order": 1,
   "variations": [
     {
-      "aspects": ["north-sea"],
+      "aspects": ["north-sea_lively"],
       "poser": "cobblemon:mucullos_north",
       "model": "cobblemon:mucullos_north.geo",
       "texture": "cobblemon:textures/pokemon/mucullos/mucullos_north.png",
       "layers": []
     },
     {
-      "aspects": ["shiny", "north-sea"],
+      "aspects": ["shiny", "north-sea_lively"],
       "texture": "cobblemon:textures/pokemon/mucullos/mucullos_north_shiny.png"
     },
     {
-      "aspects": ["alpha_eyes", "north-sea"],
+      "aspects": ["alpha_eyes", "north-sea_lively"],
       "layers": [
         {
           "name": "alpha_eyes",
