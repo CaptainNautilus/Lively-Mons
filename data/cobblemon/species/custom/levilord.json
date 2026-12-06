@@ -133,9 +133,10 @@
   },
     "behaviour": {
       "moving": {
+        "stepHeight": 2,
         "canLook": false,
         "fly": {
-            "canFly": true,
+          "canFly": true,
           "wanderChance": 1
           },          
         "swim": {
