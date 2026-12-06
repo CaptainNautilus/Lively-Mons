@@ -76,6 +76,7 @@
     ]
   },
   "moves": [
+    "1:burnup",
     "1:flamecharge",
     "1:conflagration",
     "1:bugbite",

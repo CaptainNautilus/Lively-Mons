@@ -92,6 +92,7 @@
       "20:firstimpression",
       "24:heatwave",
       "29:quiverdance",
+      "31:conflagration",
       "35:bravebird",
       "tm:acrobatics",
       "tm:aerialace",
@@ -160,12 +161,13 @@
         "consumeHeldItem": false,
         "learnableMoves": [
         "burnup"
-      ],
+        ],
         "requirements": [
           {
-            "variant": "level",
-            "minLevel": 31
-          }  
+            "variant": "use_move",
+            "move": "conflagration",
+            "amount": 20
+          }
         ]
       }
     ],
