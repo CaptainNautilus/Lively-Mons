@@ -222,7 +222,7 @@
           "legacy:toxic"
         ],
         "pokedex": [
-          "cobblemon.species.heracrosspaldea.desc1"
+          "cobblemon.species.heracrosspaldea.desc"
         ],
         "evolutions": [],
         "baseScale": 1,
@@ -552,7 +552,7 @@
           "legacy:toxic"
         ],
         "pokedex": [
-          "cobblemon.species.heracrosspaldea.desc1"
+          "cobblemon.species.heracrosspaldea.desc"
         ],
         "evolutions": [],
         "baseScale": 1,

@@ -8,7 +8,7 @@
   "height": 18,
   "weight": 14,
   "pokedex": [
-    "cobblemon.species.nyenlives.desc1"
+    "cobblemon.species.nyenlives.desc"
   ],
   "labels": [
     "custom"
@@ -225,7 +225,7 @@
       "height": 2,
       "weight": 7,
       "pokedex": [
-         "cobblemon.species.nyenlives.desc1"
+         "cobblemon.species.nyenlives.desc"
       ],
       "labels": [
         "custom"

@@ -12,7 +12,7 @@
           "h:contrary"
         ],
         "pokedex": [
-          "cobblemon.species.shucklegalar.desc1"
+          "cobblemon.species.shucklegalar.desc"
         ],
         "labels": [ "custom" ],
         "baseStats": {
@@ -218,7 +218,7 @@
           "h:contrary"
         ],
         "pokedex": [
-          "cobblemon.species.shucklegalar.desc1"
+          "cobblemon.species.shucklegalar.desc"
         ],
         "labels": [ "custom" ],
         "baseStats": {

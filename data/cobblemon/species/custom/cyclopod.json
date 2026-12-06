@@ -4,7 +4,7 @@
 "nationalPokedexNumber": 100,
 "labels": [ "custom" ],
 "pokedex": [
-  "cobblemon.species.cyclopod.desc1"
+  "cobblemon.species.cyclopod.desc"
 ],
 "height": 6,
 "weight": 50,

@@ -220,7 +220,7 @@
       "custom"
     ],
     "pokedex": [
-      "cobblemon.species.stagrion.desc1"
+      "cobblemon.species.stagrion.desc"
     ],
     "baseScale": 1.05,
   "standingEyeHeight": 0.9,

@@ -221,7 +221,7 @@
     "legacy:toxic"
         ],
         "pokedex": [
-          "cobblemon.species.tropiussanrosa.desc1"
+          "cobblemon.species.tropiussanrosa.desc"
         ],
         "evolutions": [],
         "baseScale": 2,

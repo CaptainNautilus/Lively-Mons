@@ -205,7 +205,7 @@
       "tm:flipturn"
     ],
     "pokedex": [
-      "cobblemon.species.shiboom.desc1"
+      "cobblemon.species.shiboom.desc"
     ],
 
     "baseScale": 0.8,

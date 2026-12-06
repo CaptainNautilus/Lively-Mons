@@ -223,7 +223,7 @@
     ],
 
     "pokedex": [
-      "cobblemon.species.ludikappa.desc1"
+      "cobblemon.species.ludikappa.desc"
     ],
     "preEvolution": "lombre",
     "evolutions": [],

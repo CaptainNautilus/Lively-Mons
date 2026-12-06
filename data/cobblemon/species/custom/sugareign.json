@@ -8,7 +8,7 @@
   "height": 12,
   "weight": 570,
   "pokedex": [
-    "cobblemon.species.sugareign.desc1"
+    "cobblemon.species.sugareign.desc"
   ],
   "labels": [
     "custom"
@@ -225,7 +225,7 @@
       "height": 12,
       "weight": 570,
      "pokedex": [
-        "cobblemon.species.sugareign.desc1"
+        "cobblemon.species.sugareign.desc"
       ],
       "labels": [
         "custom"

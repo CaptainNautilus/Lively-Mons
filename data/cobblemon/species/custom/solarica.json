@@ -181,7 +181,7 @@
     "egg:morningsun"
   ],
   "pokedex": [
-    "cobblemon.species.solarica.desc1"
+    "cobblemon.species.solarica.desc"
   ],
   "evolutions": [],
   "baseScale": 0.8,

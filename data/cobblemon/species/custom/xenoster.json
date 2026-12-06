@@ -4,16 +4,11 @@
 "nationalPokedexNumber": 47,
 "labels": [ "custom" ],
 "pokedex": [
-  "cobblemon.species.xenoster.desc1"
+  "cobblemon.species.xenoster.desc"
 ],
 "height": 25,
 "weight": 2550,
-
-"shoulderMountable": false,
-"shoulderEffects": [ "slow_fall" ],
-
 "preEvolution": "orbiclad",
-
 "primaryType": "psychic",
 "secondaryType":"water",
   "baseStats": {

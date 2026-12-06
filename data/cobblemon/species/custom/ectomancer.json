@@ -4,7 +4,7 @@
   "nationalPokedexNumber": 58,
   "labels": [ "custom" ],
   "pokedex": [
-  "cobblemon.species.ectomancer.desc1"
+  "cobblemon.species.ectomancer.desc"
   ],
   "preEvolution": "haghoula",
   "height": 20,

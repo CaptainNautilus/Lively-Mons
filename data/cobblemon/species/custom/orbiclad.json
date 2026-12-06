@@ -4,13 +4,10 @@
 "nationalPokedexNumber": 46,
 "labels": [ "custom" ],
 "pokedex": [
-  "cobblemon.species.orbiclad.desc1"
+  "cobblemon.species.orbiclad.desc"
 ],
 "height": 13,
 "weight": 755,
-
-"shoulderMountable": false,
-"shoulderEffects": [ "slow_fall" ],
 
 "preEvolution": "moistery",
 

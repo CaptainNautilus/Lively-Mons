@@ -9,7 +9,7 @@
         "height": 15,
         "weight": 1444,
       "pokedex": [
-        "cobblemon.species.krookodilelively.desc1"
+        "cobblemon.species.krookodilelively.desc"
       ],
       "labels": [
         "custom"
@@ -229,7 +229,7 @@
         "height": 15,
         "weight": 1444,
       "pokedex": [
-        "cobblemon.species.krookodilelively.desc1"
+        "cobblemon.species.krookodilelively.desc"
       ],
       "labels": [
         "custom"

@@ -9,7 +9,7 @@
       "height": 10,
       "weight": 534,
       "pokedex": [
-        "cobblemon.species.krokoroklively.desc1"
+        "cobblemon.species.krokoroklively.desc"
       ],
       "labels": [
         "custom"
@@ -235,7 +235,7 @@
       "height": 10,
       "weight": 534,
       "pokedex": [
-        "cobblemon.species.krokoroklively.desc1"
+        "cobblemon.species.krokoroklively.desc"
       ],
       "labels": [
         "custom"

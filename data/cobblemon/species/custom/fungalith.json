@@ -226,7 +226,7 @@
   ],
 
   "pokedex": [
-    "cobblemon.species.fungalith.desc1"
+    "cobblemon.species.fungalith.desc"
   ],
   "evolutions": [],
   "baseScale": 0.8,

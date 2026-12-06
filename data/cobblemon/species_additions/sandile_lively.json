@@ -9,7 +9,7 @@
       "height": 7,
       "weight": 228,
       "pokedex": [
-        "cobblemon.species.sandilelively.desc1"
+        "cobblemon.species.sandilelively.desc"
       ],
       "labels": [
         "custom"
@@ -227,7 +227,7 @@
       "height": 7,
       "weight": 228,
       "pokedex": [
-        "cobblemon.species.sandilelively.desc1"
+        "cobblemon.species.sandilelively.desc"
       ],
       "labels": [
         "custom"

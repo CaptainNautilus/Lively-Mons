@@ -9,7 +9,7 @@
   "weight": 85,
     "shoulderMountable": true,
   "pokedex": [
-    "cobblemon.species.grubbee.desc1"
+    "cobblemon.species.grubbee.desc"
   ],
   "labels": [
     "custom"

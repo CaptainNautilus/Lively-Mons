@@ -4,7 +4,7 @@
 "nationalPokedexNumber": 25,
 "labels": [ "custom" ],
 "pokedex": [
-  "cobblemon.species.petrolisk.desc1"
+  "cobblemon.species.petrolisk.desc"
 ],
 "height": 25,
 "weight": 5200,
