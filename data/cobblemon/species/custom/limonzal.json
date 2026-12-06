@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "limonzal",
+    "name": "Limonzal",
     "nationalPokedexNumber": 2,
     "primaryType": "grass",
     "secondaryType": "electric",
@@ -19,7 +19,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 147,
     "experienceGroup": "medium_slow",
     "eggCycles": 15,

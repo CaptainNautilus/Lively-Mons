@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "spinarift",
+    "name": "Spinarift",
     "nationalPokedexNumber": 90,
     "primaryType": "rock",
     "secondaryType": "water",
@@ -20,7 +20,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 182,
     "experienceGroup": "medium_fast",
     "eggCycles": 30,

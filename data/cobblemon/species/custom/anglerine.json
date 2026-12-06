@@ -1,20 +1,15 @@
 {
-    "implemented": true,
-"name": "anglerine",
-"nationalPokedexNumber": 81,
-"labels": [ "custom" ],
-"pokedex": [
-  "cobblemon.species.anglerine.desc"
-],
-"height": 24,
-"weight": 2700,
-"preEvolution": "lanturn",
-"forms": [
-  { "name": "normal" }
-],
-"shoulderMountable": false,
-
-"primaryType": "electric",
+  "implemented": true,
+  "name": "Anglerine",
+  "nationalPokedexNumber": 81,
+  "labels": [ "custom" ],
+  "pokedex": [
+    "cobblemon.species.anglerine.desc"
+  ],
+  "height": 24,
+  "weight": 2700,
+  "preEvolution": "lanturn",
+  "primaryType": "electric",
   "secondaryType": "water",
   "baseStats": {
     "hp": 135,

@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "budabon",
+    "name": "Budabon",
     "features": [
       "kantonian",
       "johtonian", 
@@ -60,7 +60,7 @@
   "catchRate": 200,
   "eggCycles": 10,
   "baseFriendship": 100,
-  "shoulderMountable": false,
+  "shoulderMountable": true,
   "baseScale": 0.75,
   "standingEyeHeight": 0.65,
   "swimmingEyeHeight": 0.65,

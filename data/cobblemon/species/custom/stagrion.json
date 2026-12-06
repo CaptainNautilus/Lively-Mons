@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "stagrion",
+    "name": "Stagrion",
     "nationalPokedexNumber": 60,
     "primaryType": "ghost",
     "secondaryType": "normal",
@@ -49,7 +49,6 @@
     },
     "catchRate": 75,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 166,
     "experienceGroup": "medium_fast",
     "eggCycles": 20,

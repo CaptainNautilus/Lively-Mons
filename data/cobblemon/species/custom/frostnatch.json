@@ -1,6 +1,6 @@
 {
     "implemented": true,
-"name": "frostnatch",
+"name": "Frostnatch",
 "nationalPokedexNumber": 73,
 "primaryType": "ice",
   "secondaryType": "flying",
@@ -42,7 +42,7 @@
   "catchRate": 255,
   "eggCycles": 15,
   "baseFriendship": 50,
-    "shoulderMountable": true,
+  "shoulderMountable": true,
   "baseScale": 0.95,
   "standingEyeHeight": 0.8,
   "swimmingEyeHeight": 0.8,

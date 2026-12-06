@@ -7,7 +7,7 @@
   "maleRatio": 0.5,
   "height": 5,
   "weight": 85,
-    "shoulderMountable": true,
+  "shoulderMountable": true,
   "pokedex": [
     "cobblemon.species.grubbee.desc"
   ],

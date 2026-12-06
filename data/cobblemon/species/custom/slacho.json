@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "slacho",
+    "name": "Slacho",
     "nationalPokedexNumber": 6,
     "primaryType": "fire",
     "secondaryType":"ice",
@@ -66,7 +66,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 239,
     "experienceGroup": "medium_slow",
     "eggCycles": 20,

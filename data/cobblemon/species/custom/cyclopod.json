@@ -1,6 +1,6 @@
 {
 "implemented": true,
-"name": "cyclopod",
+"name": "Cyclopod",
 "nationalPokedexNumber": 100,
 "labels": [ "custom" ],
 "pokedex": [
@@ -8,9 +8,7 @@
 ],
 "height": 6,
 "weight": 50,
-
-"shoulderMountable": false,
-
+"shoulderMountable": true,
 "primaryType": "water",
   "secondaryType": "dark",
   "baseStats": {

@@ -77,6 +77,28 @@
       "namedAnimations": {
         "cry": "q.bedrock_stateful('dummy', 'cry')"
       }
+    },
+    "shoulder_left": {
+      "poseTypes": ["SHOULDER_LEFT"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('cyclopod', 'shoulder_left')"
+        ],
+      "quirks": [
+          "q.bedrock_quirk('cyclopod', 'blink')",
+          "q.bedrock_quirk('cyclopod', 'quirk')"
+      ]
+    },
+    "shoulder_right": {
+      "poseTypes": ["SHOULDER_RIGHT"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('cyclopod', 'shoulder_right')"
+      ],
+      "quirks": [
+          "q.bedrock_quirk('cyclopod', 'blink')",
+          "q.bedrock_quirk('cyclopod', 'quirk')"
+      ]
     }
   }
 }

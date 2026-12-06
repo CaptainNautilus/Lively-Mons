@@ -1,6 +1,6 @@
 {
-    "implemented": true,
-"name": "eggward",
+"implemented": true,
+"name": "Eggward",
 "nationalPokedexNumber": 18,
 "labels": [ "custom" ],
 "pokedex": [
@@ -20,7 +20,7 @@
     "speed": 20
   },
   "catchRate": 255,
-    "shoulderMountable": true,
+  "shoulderMountable": true,
   "maleRatio": 0.5,
   "baseExperienceYield": 50,
   "experienceGroup": "medium_slow",

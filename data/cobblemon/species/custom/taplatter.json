@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "taplatter",
+    "name": "Taplatter",
     "nationalPokedexNumber": 65,
     "labels": [ "custom" ],
     "primaryType": "poison",
@@ -52,7 +52,6 @@
         },
     "catchRate": 255,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 52,
     "experienceGroup": "medium_slow",
     "eggCycles": 20,

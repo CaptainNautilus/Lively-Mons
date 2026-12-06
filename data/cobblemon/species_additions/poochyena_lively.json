@@ -1,5 +1,5 @@
 {
-    "target": "cobblemon:poochyena",
+    "target": "cobblemon:Poochyena",
   "behaviour": {
     "entityInteract": {
       "avoidedBySkeleton": true

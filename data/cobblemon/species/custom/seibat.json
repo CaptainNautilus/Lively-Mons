@@ -1,6 +1,6 @@
 {
 "implemented": true,
-"name": "seibat",
+"name": "Seibat",
 "nationalPokedexNumber": 72,
 "labels": [ "custom" ],
 "pokedex": [
@@ -12,8 +12,7 @@
 "forms": [
   { "name": "normal" }
 ],
-    "shoulderMountable": true,
-
+"shoulderMountable": true,
 "primaryType": "dark",
   "secondaryType": "flying",
   "baseStats": {

@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "pilolint",
+    "name": "Pilolint",
     "nationalPokedexNumber": 39,
     "primaryType": "fairy",
     "secondaryType": "ground",
@@ -71,7 +71,6 @@
     },
     "catchRate": 75,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 158,
     "experienceGroup": "slow",
     "eggCycles": 20,

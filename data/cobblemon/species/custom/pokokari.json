@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "pokokari",
+    "name": "Pokokari",
     "nationalPokedexNumber": 26,
     "primaryType": "electric",
     "secondaryType": "ground",
@@ -42,7 +42,7 @@
     },
     "catchRate": 180,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
+    "shoulderMountable": true,
     "baseExperienceYield": 153,
     "experienceGroup": "medium_fast",
     "eggCycles": 10,

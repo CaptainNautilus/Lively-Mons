@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "mortaraid",
+    "name": "Mortaraid",
     "nationalPokedexNumber": 9,
     "primaryType": "water",
     "secondaryType":"rock",
@@ -19,7 +19,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 241,
     "experienceGroup": "medium_slow",
     "eggCycles": 20,

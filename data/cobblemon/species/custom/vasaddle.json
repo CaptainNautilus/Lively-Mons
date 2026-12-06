@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "vasaddle",
+    "name": "Vasaddle",
     "nationalPokedexNumber": 8,
     "primaryType": "water",
     "secondaryType":"rock",
@@ -19,7 +19,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 142,
     "experienceGroup": "medium_slow",
     "eggCycles": 20,

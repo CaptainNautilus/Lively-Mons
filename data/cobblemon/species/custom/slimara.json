@@ -1,6 +1,6 @@
 {
-    "implemented": true,
-  "name": "slimara",
+  "implemented": true,
+  "name": "Slimara",
   "nationalPokedexNumber": 56,
   "labels": [ "custom" ],
   "pokedex": [
@@ -11,7 +11,7 @@
   
   "primaryType": "fairy",
   "secondaryType":"ghost",
-    "shoulderMountable": true,
+  "shoulderMountable": true,
   "baseStats": {
     "hp": 53,
     "attack": 30,

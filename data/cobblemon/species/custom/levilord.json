@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "levilord",
+    "name": "Levilord",
     "nationalPokedexNumber": 55,
     "primaryType": "flying",
     "secondaryType":"ice",
@@ -166,7 +166,6 @@
         },
     "catchRate": 60,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 175,
     "experienceGroup": "fluctuating",
     "eggCycles": 40,

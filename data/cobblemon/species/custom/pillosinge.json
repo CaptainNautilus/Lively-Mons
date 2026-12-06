@@ -1,6 +1,6 @@
   {
     "implemented": true,
-    "name": "pillosinge",
+    "name": "Pillosinge",
     "nationalPokedexNumber": 5,
     "primaryType": "fire",
     "secondaryType":"ice",
@@ -50,7 +50,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 142,
     "experienceGroup": "medium_slow",
     "eggCycles": 20,

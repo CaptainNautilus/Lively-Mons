@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "thunkoo",
+    "name": "Thunkoo",
     "nationalPokedexNumber": 53,
     "primaryType": "grass",
     "secondaryType": "flying",
@@ -20,7 +20,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 159,
     "experienceGroup": "medium_slow",
     "eggCycles": 15,

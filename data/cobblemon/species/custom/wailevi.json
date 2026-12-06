@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "wailevi",
+    "name": "Wailevi",
     "nationalPokedexNumber": 54,
     "primaryType": "flying",
     "secondaryType":"ice",
@@ -97,7 +97,6 @@
       },
     "catchRate": 125,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 80,
     "experienceGroup": "fluctuating",
     "eggCycles": 40,

@@ -1,6 +1,6 @@
 {
   "implemented": true,
-  "name": "solarica",
+  "name": "Solarica",
   "nationalPokedexNumber": 28,
   "labels": [ "custom" ],
   "primaryType": "bug",
@@ -50,7 +50,6 @@
       },
   "catchRate": 25,
   "maleRatio": 0.5,
-  "shoulderMountable": false,
   "baseExperienceYield": 175,
   "experienceGroup": "fast",
   "eggCycles": 25,

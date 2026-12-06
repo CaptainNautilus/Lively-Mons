@@ -1,6 +1,6 @@
 {
   "implemented": true,
-  "name": "lupayena",
+  "name": "Lupayena",
   "nationalPokedexNumber": 83,
   "primaryType": "dark",
   "abilities": [
@@ -52,7 +52,6 @@
   },
   "catchRate": 45,
   "maleRatio": 0,
-  "shoulderMountable": false,
   "baseExperienceYield": 268,
   "experienceGroup": "medium_fast",
   "eggCycles": 15,

@@ -36,7 +36,6 @@
   },
   "catchRate": 25,
   "maleRatio": 0.5,
-  "shoulderMountable": false,
   "baseExperienceYield": 189,
   "experienceGroup": "slow",
   "eggCycles": 30,

@@ -1,6 +1,6 @@
 {
-  "implemented": true,
-"name": "moistery",
+"implemented": true,
+"name": "Moistery",
 "nationalPokedexNumber": 45,
 "labels": [ "custom" ],
 "pokedex": [
@@ -8,10 +8,7 @@
 ],
 "height": 4,
 "weight": 525,
-
-    "shoulderMountable": true,
-
-
+"shoulderMountable": true,
 "primaryType": "psychic",
 "secondaryType":"water",
 "baseStats": {

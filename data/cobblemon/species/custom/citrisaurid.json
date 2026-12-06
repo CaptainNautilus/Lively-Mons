@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "citrisaurid",
+    "name": "Citrisaurid",
     "nationalPokedexNumber": 3,
     "primaryType": "grass",
     "secondaryType": "electric",
@@ -19,7 +19,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 265,
     "experienceGroup": "medium_slow",
     "eggCycles": 15,

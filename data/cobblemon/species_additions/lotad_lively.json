@@ -1,5 +1,5 @@
 {
-    "target": "cobblemon:lotad",
+    "target": "cobblemon:Lotad",
   "behaviour": {
     "moving": {
       "walk": {

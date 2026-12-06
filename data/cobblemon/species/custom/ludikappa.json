@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "ludikappa",
+    "name": "Ludikappa",
     "nationalPokedexNumber": 82,
     "primaryType": "water",
     "secondaryType": "grass",
@@ -20,7 +20,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 240,
     "experienceGroup": "medium_slow",
     "eggCycles": 15,

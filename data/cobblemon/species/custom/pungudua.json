@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "pungudua",
+    "name": "Pungudua",
     "nationalPokedexNumber": 66,
     "labels": [ "custom" ],
     "preEvolution": "taplatter",
@@ -49,7 +49,6 @@
         },
     "catchRate": 90,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 172,
     "experienceGroup": "medium_slow",
     "eggCycles": 20,

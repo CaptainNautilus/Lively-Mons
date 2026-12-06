@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "dollamb",
+    "name": "Dollamb",
     "nationalPokedexNumber": 22,
     "labels": [ "custom" ],
     "primaryType": "normal",
@@ -57,7 +57,6 @@
         },
     "catchRate": 255,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 122,
     "experienceGroup": "medium_fast",
     "eggCycles": 15,

@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "folly",
+    "name": "Folly",
     "nationalPokedexNumber": 23,
     "primaryType": "normal",
     "secondaryType":"poison",
@@ -54,7 +54,6 @@
         },
     "catchRate": 255,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 122,
     "experienceGroup": "medium_fast",
     "eggCycles": 15,

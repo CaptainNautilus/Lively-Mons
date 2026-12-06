@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "shiboom",
+    "name": "Shiboom",
     "nationalPokedexNumber": 44,
     "primaryType": "fire",
     "secondaryType": "dragon",
@@ -61,7 +61,6 @@
       },
     "catchRate": 75,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 165,
     "experienceGroup": "medium_fast",
     "eggCycles": 20,

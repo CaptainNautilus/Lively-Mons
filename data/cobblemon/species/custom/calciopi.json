@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "calciopi",
+    "name": "Calciopi",
     "nationalPokedexNumber": 88,
     "primaryType": "rock",
     "secondaryType": "ghost",
@@ -20,7 +20,6 @@
     },
     "catchRate": 45,
     "maleRatio": 0.875,
-    "shoulderMountable": false,
     "baseExperienceYield": 173,
     "experienceGroup": "medium_fast",
     "eggCycles": 30,

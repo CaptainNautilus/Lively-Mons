@@ -1,6 +1,6 @@
 {
-    "implemented": true,
-"name": "keenai",
+"implemented": true,
+"name": "Keenai",
 "nationalPokedexNumber": 63,
 "labels": [ "custom" ],
 "pokedex": [
@@ -8,9 +8,7 @@
 ],
 "height": 3,
 "weight": 42,
-
-    "shoulderMountable": true,
-
+"shoulderMountable": true,
 "primaryType": "steel",
   "secondaryType": "fighting",
   "baseStats": {

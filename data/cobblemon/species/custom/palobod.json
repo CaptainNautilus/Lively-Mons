@@ -1,6 +1,6 @@
 {
     "implemented": true,
-    "name": "palobod",
+    "name": "Palobod",
     "aspects": [
       "natural-pose"
     ],
@@ -22,7 +22,6 @@
     },
     "catchRate": 60,
     "maleRatio": 0.5,
-    "shoulderMountable": false,
     "baseExperienceYield": 168,
     "experienceGroup": "medium_fast",
     "eggCycles": 15,

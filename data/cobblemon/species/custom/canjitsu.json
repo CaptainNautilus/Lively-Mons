@@ -1,6 +1,6 @@
 {
     "implemented": true,
-"name": "canjitsu",
+"name": "Canjitsu",
 "nationalPokedexNumber": 61,
 "labels": [ "custom" ],
 "pokedex": [
@@ -8,9 +8,6 @@
 ],
 "height": 10,
 "weight": 145,
-
-"shoulderMountable": false,
-
 "primaryType": "grass",
   "secondaryType": "dragon",
   "baseStats": {
