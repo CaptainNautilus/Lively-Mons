@@ -1,0 +1,30 @@
+{
+    "species": "cobblemon:budabon",
+    "order": 15,
+    "variations": [
+      {
+        "aspects": [ "bloodmoon"],
+        "poser": "cobblemon:budabon_fai",
+        "model": "cobblemon:budabon_fai.geo",
+        "texture": "cobblemon:textures/pokemon/budabon/budabon_fai.png",
+        "layers": []
+      },
+      {
+        "aspects": [ "shiny", "bloodmoon" ],
+        "texture": "cobblemon:textures/pokemon/budabon/budabon_fai_shiny.png",
+        "layers":[]
+      },
+      {
+        "aspects": [
+          "alpha_eyes", "bloodmoon" 
+        ],
+        "layers": [
+          {
+            "name": "alpha_eyes",
+            "texture": "cobblemon:textures/pokemon/budabon/budabon_fai_alpha.png",
+            "emissive": true
+          }
+        ]
+      }
+  ]
+}

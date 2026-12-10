@@ -63,6 +63,10 @@
     {
       "displayForm": "Jetian",
       "unlockForms": ["Jetian"]
+    },
+    {
+      "displayForm": "Fai",
+      "unlockForms": ["Fai"]
     }
   ],
   "variations": []
