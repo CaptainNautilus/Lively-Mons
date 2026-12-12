@@ -211,7 +211,7 @@
 				},
 				"body": {
 					"rotation": ["-12.5-math.cos(q.anim_time*90*1)*2", 0, "math.sin(q.anim_time*90*1)*2"],
-					"position": [0, "6-1*math.sin(q.anim_time*90*1+30)", 0]
+					"position": [0, "4-1*math.sin(q.anim_time*90*1+30)", 0]
 				},
 				"torso_slime": {
 					"scale": 1.15
@@ -285,7 +285,7 @@
 				},
 				"body": {
 					"rotation": ["-12.5-math.cos(q.anim_time*90*1)*2", 0, "math.sin(q.anim_time*90*1)*2"],
-					"position": [0, "-1*math.sin(q.anim_time*90*1+30)", 0]
+					"position": [0, "4-1*math.sin(q.anim_time*90*1+30)", 0]
 				},
 				"torso_slime": {
 					"position": ["math.sin(q.anim_time*90*3+120)*0.5/2", 0, "math.cos(q.anim_time*90*3+120)*0.3/2"],
@@ -356,7 +356,7 @@
 				},
 				"body": {
 					"rotation": ["-7.5-math.cos(q.anim_time*90*2)*4", 0, "math.sin(q.anim_time*90*2)*4"],
-					"position": [0, "5-2*math.sin(q.anim_time*90*1+30)", 0]
+					"position": [0, "3-2*math.sin(q.anim_time*90*1+30)", 0]
 				},
 				"torso_slime": {
 					"position": [0, 0, "math.clamp(-math.sin(q.anim_time*90*2+60+90),-0.45,1)*0.5/2"],
@@ -386,7 +386,7 @@
 			"bones": {
 				"body": {
 					"rotation": ["-12.5-math.cos(q.anim_time*90*1)*2", 0, "math.sin(q.anim_time*90*1)*2"],
-					"position": [0, "5-1*math.sin(q.anim_time*90*1+30)", 0],
+					"position": [0, "3-1*math.sin(q.anim_time*90*1+30)", 0],
 					"scale": 1
 				},
 				"torso": {
