@@ -9,10 +9,6 @@
       "learnableMoves": ["frameshift"],
       "requirements": [
         {
-          "variant": "level",
-          "minLevel": 1
-        },
-        {
           "variant": "party_member",
           "target": "glitchit",
           "contains": true
@@ -26,10 +22,6 @@
       "consumeHeldItem": true,
       "learnableMoves": ["frameshift"],
       "requirements": [
-        {
-          "variant": "level",
-          "minLevel": 1
-        },
         {
           "variant": "party_member",
           "target": "malarach",

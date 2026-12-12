@@ -263,10 +263,6 @@
       "learnableMoves": [],
       "requirements": [
         {
-          "variant": "level",
-          "minLevel": 1
-        },
-        {
           "variant": "defeat",
           "target": "porygon",
           "amount": 1
@@ -281,10 +277,6 @@
       "learnableMoves": [],
       "requirements": [
         {
-          "variant": "level",
-          "minLevel": 1
-        },
-        {
           "variant": "defeat",
           "target": "porygon2",
           "amount": 1
@@ -298,10 +290,6 @@
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [
-        {
-          "variant": "level",
-          "minLevel": 1
-        },
         {
           "variant": "defeat",
           "target": "porygonz",
