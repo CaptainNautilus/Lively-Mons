@@ -91,6 +91,7 @@
   },
         "moves": [
           "1:fairywind",
+          "1:healpulse",
           "1:tackle",
           "1:leer",
           "5:furyattack",
@@ -180,7 +181,6 @@
           "tm:mistyterrain",
           "tm:charm",
           "tm:babydolleyes",
-          "tm:healpulse",
           "tm:safeguard",
           "tutor:aerialace",
           "tutor:bugbite",
@@ -421,6 +421,7 @@
   },
         "moves": [
           "1:fairywind",
+          "1:healpulse",
           "1:tackle",
           "1:leer",
           "5:furyattack",
@@ -510,7 +511,6 @@
           "tm:mistyterrain",
           "tm:charm",
           "tm:babydolleyes",
-          "tm:healpulse",
           "tm:safeguard",
           "tutor:aerialace",
           "tutor:bugbite",
