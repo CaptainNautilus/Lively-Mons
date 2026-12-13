@@ -3,7 +3,10 @@
     "name": "Krillcracker",
     "nationalPokedexNumber": 43,
     "primaryType": "fire",
-    "labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "abilities": [
       "flashfire",
       "unburden",

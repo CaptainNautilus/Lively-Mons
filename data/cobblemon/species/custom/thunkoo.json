@@ -232,9 +232,10 @@
     "tm:worryseed",
     "tm:zenheadbutt"
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.thunkoo.desc"
     ],

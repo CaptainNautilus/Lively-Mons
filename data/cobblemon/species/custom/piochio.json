@@ -244,9 +244,10 @@
     "tm:worryseed",
     "tm:zenheadbutt"
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.piochio.desc"
     ],

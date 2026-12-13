@@ -4,7 +4,10 @@
     "nationalPokedexNumber": 23,
     "primaryType": "normal",
     "secondaryType":"poison",
-    "labels":["custom"],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "abilities": [
       "linkedminds",
       "h:regenerator"

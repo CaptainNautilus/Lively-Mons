@@ -173,9 +173,10 @@
       "legacy:swagger",
       "legacy:toxic"
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.linub.desc"
     ],

@@ -4,8 +4,10 @@
     "nationalPokedexNumber": 54,
     "primaryType": "flying",
     "secondaryType":"ice",
-    "labels":["custom"],
-
+    "labels": [ 
+      "custom",
+      "lively"
+    ],
     "abilities": [
       "cumulonimbus",
       "cloudnine",

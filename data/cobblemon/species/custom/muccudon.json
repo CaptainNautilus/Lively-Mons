@@ -10,8 +10,9 @@
   "pokedex": [
     "cobblemon.species.muccudon.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [
     "south-sea_lively"
@@ -228,8 +229,9 @@
       "pokedex": [
         "cobblemon.species.muccudon-north.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": [
         "north-sea_lively"

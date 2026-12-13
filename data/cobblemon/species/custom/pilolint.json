@@ -200,9 +200,10 @@
       "legacy:swagger",
       "legacy:toxic"
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.pilolint.desc"
     ],

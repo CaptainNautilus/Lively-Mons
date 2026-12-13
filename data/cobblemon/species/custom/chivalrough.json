@@ -9,8 +9,9 @@
   "pokedex": [
     "cobblemon.species.chivalrough.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

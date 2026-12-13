@@ -2,7 +2,10 @@
     "implemented": true,
 "name": "Xenoster",
 "nationalPokedexNumber": 47,
-"labels": [ "custom" ],
+"labels": [ 
+  "custom",
+  "lively"
+],
 "pokedex": [
   "cobblemon.species.xenoster.desc"
 ],

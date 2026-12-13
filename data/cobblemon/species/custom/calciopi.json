@@ -216,8 +216,9 @@
       "tm:wonderroom",
       "tm:zenheadbutt"
     ],
-    "labels": [
-      "custom"
+    "labels": [ 
+      "custom",
+      "lively"
     ],
     "pokedex": [
       "cobblemon.species.calciopi.desc"

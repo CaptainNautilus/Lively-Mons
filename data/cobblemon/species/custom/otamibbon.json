@@ -8,8 +8,9 @@
   "pokedex": [
     "cobblemon.species.otamibbon.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

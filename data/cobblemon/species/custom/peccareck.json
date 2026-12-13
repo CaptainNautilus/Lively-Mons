@@ -9,8 +9,9 @@
   "pokedex": [
     "cobblemon.species.peccareck.desc"
   ],
-  "labels": [
-    "gen9"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

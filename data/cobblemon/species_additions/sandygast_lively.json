@@ -10,7 +10,10 @@
         "clearbody",
         "h:hugepower"
       ],
-      "labels": [ "custom" ],
+      "labels": [ 
+        "custom",
+        "lively"
+      ],
         "baseStats": {
           "hp": 55,
           "attack": 40,

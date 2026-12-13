@@ -14,7 +14,10 @@
         "pokedex": [
           "cobblemon.species.shucklegalar.desc"
         ],
-        "labels": [ "custom" ],
+      "labels": [ 
+        "custom",
+        "lively"
+      ],
         "baseStats": {
           "hp": 10,
           "attack": 230,
@@ -220,7 +223,10 @@
         "pokedex": [
           "cobblemon.species.shucklegalar.desc"
         ],
-        "labels": [ "custom" ],
+      "labels": [ 
+        "custom",
+        "lively"
+      ],
         "baseStats": {
           "hp": 10,
           "attack": 230,

@@ -218,9 +218,10 @@
       "tutor:swift",
       "tutor:swordsdance"  
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.slacho.desc"
     ],

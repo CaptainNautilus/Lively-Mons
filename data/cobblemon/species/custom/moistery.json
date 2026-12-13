@@ -2,7 +2,10 @@
 "implemented": true,
 "name": "Moistery",
 "nationalPokedexNumber": 45,
-"labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
 "pokedex": [
 "cobblemon.species.moistery.desc"
 ],

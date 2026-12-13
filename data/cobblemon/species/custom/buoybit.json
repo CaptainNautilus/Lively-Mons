@@ -9,8 +9,9 @@
   "pokedex": [
     "cobblemon.species.buoybit.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

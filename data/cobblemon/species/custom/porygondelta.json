@@ -9,8 +9,9 @@
   "pokedex": [
     "cobblemon.species.porygondelta.desc"
   ],
-  "labels": [
-    "gen4"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

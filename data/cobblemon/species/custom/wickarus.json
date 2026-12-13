@@ -2,7 +2,10 @@
     "implemented": true,
     "name": "Wickarus",
     "nationalPokedexNumber": 27,
-    "labels": [ "custom" ],
+    "labels": [ 
+      "custom",
+      "lively"
+    ],
     "primaryType": "bug",
     "secondaryType":"flying",
     "abilities": [

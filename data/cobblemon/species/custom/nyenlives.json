@@ -10,8 +10,9 @@
   "pokedex": [
     "cobblemon.species.nyenlives.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [
     "boxed-form"
@@ -226,8 +227,9 @@
       "pokedex": [
          "cobblemon.species.nyenlives.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": [
         "unboxed-form"

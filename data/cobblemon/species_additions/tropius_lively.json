@@ -10,8 +10,10 @@
           "hustle",
           "h:harvest"
         ],
-        
-        "labels": [ "custom" ],
+      "labels": [ 
+        "custom",
+        "lively"
+      ],
         "baseStats": {
           "hp": 140,
           "attack": 95,

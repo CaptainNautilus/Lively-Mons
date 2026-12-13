@@ -10,8 +10,9 @@
   "pokedex": [
     "cobblemon.species.sugareign.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [
     "male"
@@ -227,8 +228,9 @@
      "pokedex": [
         "cobblemon.species.sugareign.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": [
         "female"

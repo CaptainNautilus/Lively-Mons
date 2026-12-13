@@ -11,8 +11,9 @@
       "pokedex": [
         "cobblemon.species.krokoroklively.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": ["lively"],
       "abilities": [
@@ -237,8 +238,9 @@
       "pokedex": [
         "cobblemon.species.krokoroklively.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": ["sanrosan"],
       "abilities": [

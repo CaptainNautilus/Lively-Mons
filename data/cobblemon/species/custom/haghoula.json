@@ -2,7 +2,10 @@
   "implemented": true,
   "name": "Haghoula",
   "nationalPokedexNumber": 57,
-  "labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
   "pokedex": [
   "cobblemon.species.haghoula.desc"
   ],

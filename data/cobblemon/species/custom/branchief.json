@@ -2,7 +2,10 @@
 "implemented": true,
 "name": "Branchief",
 "nationalPokedexNumber": 62,
-"labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
 "preEvolution": "canjitsu",
 "pokedex": [
   "cobblemon.species.branchief.desc"

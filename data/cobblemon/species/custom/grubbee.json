@@ -11,8 +11,9 @@
   "pokedex": [
     "cobblemon.species.grubbee.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

@@ -206,10 +206,10 @@
       "tm:flipturn",
       "tm:chillingwater"
     ],
-
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.polporos.desc"
     ],

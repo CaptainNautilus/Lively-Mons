@@ -10,8 +10,9 @@
   "pokedex": [
     "cobblemon.species.laprise.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

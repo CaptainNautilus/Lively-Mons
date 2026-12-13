@@ -175,9 +175,10 @@
       "tm:workup",
       "tm:zenheadbutt"
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.pokokari.desc"
     ],

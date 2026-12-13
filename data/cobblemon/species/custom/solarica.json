@@ -2,7 +2,10 @@
   "implemented": true,
   "name": "Solarica",
   "nationalPokedexNumber": 28,
-  "labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
   "primaryType": "bug",
   "secondaryType":"fire",
   "abilities": [

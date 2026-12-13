@@ -2,7 +2,10 @@
     "implemented": true,
     "name": "Pungudua",
     "nationalPokedexNumber": 66,
-    "labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "preEvolution": "taplatter",
     "primaryType": "poison",
     "abilities": [

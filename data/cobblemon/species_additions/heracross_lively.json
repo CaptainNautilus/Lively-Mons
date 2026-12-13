@@ -11,8 +11,10 @@
           "friendguard",
           "h:moxie"
         ],
-        
-        "labels": [ "custom" ],
+        "labels": [ 
+          "custom",
+          "lively"
+        ],
         "baseStats": {
           "hp": 100,
           "attack": 115,
@@ -265,8 +267,10 @@
           "friendguard",
           "h:moxie"
         ],
-        
-        "labels": [ "custom" ],
+        "labels": [ 
+          "custom",
+          "lively"
+        ],
         "baseStats": {
           "hp": 100,
           "attack": 115,

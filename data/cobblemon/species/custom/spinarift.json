@@ -278,9 +278,10 @@
       "tm:chillingwater",
       "tm:flamethrower"
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.spinarift.desc"
     ],

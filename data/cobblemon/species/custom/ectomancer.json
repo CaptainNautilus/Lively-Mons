@@ -2,7 +2,10 @@
     "implemented": true,
   "name": "Ectomancer",
   "nationalPokedexNumber": 58,
-  "labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
   "pokedex": [
   "cobblemon.species.ectomancer.desc"
   ],

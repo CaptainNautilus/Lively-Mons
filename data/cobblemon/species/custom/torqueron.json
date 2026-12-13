@@ -10,8 +10,9 @@
   "pokedex": [
     "cobblemon.species.torqueron.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

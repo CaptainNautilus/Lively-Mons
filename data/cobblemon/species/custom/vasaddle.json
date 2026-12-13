@@ -204,11 +204,11 @@
       "tutor:watergun",
       "tutor:waterpledge",
       "tutor:waterpulse"  
-  
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.vasaddle.desc"
     ],

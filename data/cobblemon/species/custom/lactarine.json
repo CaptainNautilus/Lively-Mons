@@ -9,8 +9,9 @@
   "pokedex": [
     "cobblemon.species.lactarine.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

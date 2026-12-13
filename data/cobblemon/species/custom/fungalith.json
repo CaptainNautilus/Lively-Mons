@@ -4,7 +4,10 @@
   "nationalPokedexNumber": 69,
   "primaryType": "ground",
   "secondaryType": "grass",
-  "labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
   "abilities": [
     "sandspit",
     "watercompaction",

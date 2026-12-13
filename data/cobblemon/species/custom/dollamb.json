@@ -2,7 +2,10 @@
     "implemented": true,
     "name": "Dollamb",
     "nationalPokedexNumber": 22,
-    "labels": [ "custom" ],
+    "labels": [ 
+      "custom",
+      "lively"
+    ],
     "primaryType": "normal",
     "secondaryType": "poison",
     "abilities": [

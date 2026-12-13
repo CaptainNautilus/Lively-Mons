@@ -11,8 +11,9 @@
       "pokedex": [
         "cobblemon.species.sandilelively.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": [
         "lively"
@@ -229,8 +230,9 @@
       "pokedex": [
         "cobblemon.species.sandilelively.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": [
         "sanrosan"

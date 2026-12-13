@@ -9,8 +9,9 @@
   "pokedex": [
     "cobblemon.species.calfresh.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

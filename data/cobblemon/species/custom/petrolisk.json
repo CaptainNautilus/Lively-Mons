@@ -2,7 +2,10 @@
 "implemented": true,
 "name": "Petrolisk",
 "nationalPokedexNumber": 25,
-"labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
 "pokedex": [
   "cobblemon.species.petrolisk.desc"
 ],

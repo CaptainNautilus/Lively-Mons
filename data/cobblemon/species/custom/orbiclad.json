@@ -2,7 +2,10 @@
 "implemented": true,
 "name": "Orbiclad",
 "nationalPokedexNumber": 46,
-"labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
 "pokedex": [
   "cobblemon.species.orbiclad.desc"
 ],

@@ -212,8 +212,9 @@
       "legacy:toxic",
       "special:healbell"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "pokedex": [
     "cobblemon.species.lupayena.desc"

@@ -184,9 +184,10 @@
       "tutor:synthesis",
       "tutor:worryseed"
     ],
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.limonzal.desc"
     ],

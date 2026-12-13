@@ -10,8 +10,9 @@
   "pokedex": [
     "cobblemon.species.frivid.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [],
   "abilities": [

@@ -2,7 +2,10 @@
 "implemented": true,
 "name": "Seibat",
 "nationalPokedexNumber": 72,
-"labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
 "pokedex": [
   "cobblemon.species.seibat.desc"
 ],

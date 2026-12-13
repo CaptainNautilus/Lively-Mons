@@ -231,9 +231,10 @@
       }
     ]
   },
-    "labels": [
-      "custom"
-    ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "pokedex": [
       "cobblemon.species.palobod.desc"
     ],
@@ -268,9 +269,10 @@
       "pokedex": [
         "cobblemon.species.palobod.desc"
       ],
-      "labels": [
-        "custom"
-      ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
       "aspects": [
         "prideful-pose"
       ],
@@ -285,9 +287,10 @@
       "pokedex": [
         "cobblemon.species.palobod.desc"
       ],
-      "labels": [
-        "custom"
-      ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
       "aspects": [
         "mighty-pose"
       ],
@@ -302,9 +305,10 @@
       "pokedex": [
         "cobblemon.species.palobod.desc"
       ],
-      "labels": [
-        "custom"
-      ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
       "aspects": [
         "nerdy-pose"
       ],
@@ -319,9 +323,10 @@
       "pokedex": [
         "cobblemon.species.palobod.desc"
       ],
-      "labels": [
-        "custom"
-      ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
       "aspects": [
         "spiral-pose"
       ],
@@ -336,9 +341,10 @@
       "pokedex": [
         "cobblemon.species.palobod.desc"
       ],
-      "labels": [
-        "custom"
-      ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
       "aspects": [
         "thinker-pose"
       ],
@@ -353,9 +359,10 @@
       "pokedex": [
         "cobblemon.species.palobod.desc"
       ],
-      "labels": [
-        "custom"
-      ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
       "aspects": [
         "striking-pose"
       ],

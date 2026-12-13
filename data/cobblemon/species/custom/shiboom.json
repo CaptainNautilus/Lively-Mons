@@ -4,7 +4,10 @@
     "nationalPokedexNumber": 44,
     "primaryType": "fire",
     "secondaryType": "dragon",
-    "labels": [ "custom" ],
+  "labels": [ 
+    "custom",
+    "lively"
+  ],
     "abilities": [
       "flashfire",
       "unburden",

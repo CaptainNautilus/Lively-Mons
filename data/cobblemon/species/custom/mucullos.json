@@ -10,8 +10,9 @@
   "pokedex": [
     "cobblemon.species.mucullos.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [
     "south-sea_lively"
@@ -202,8 +203,9 @@
       "pokedex": [
         "cobblemon.species.mucullos-north.desc"
       ],
-      "labels": [
-        "custom"
+      "labels": [ 
+        "custom",
+        "lively"
       ],
       "aspects": [
         "north-sea_lively"

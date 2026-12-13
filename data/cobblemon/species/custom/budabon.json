@@ -27,8 +27,9 @@
   "pokedex": [
     "cobblemon.species.budabon_kanto.desc"
   ],
-  "labels": [
-    "custom"
+  "labels": [ 
+    "custom",
+    "lively"
   ],
   "aspects": [
 "kantonian"
