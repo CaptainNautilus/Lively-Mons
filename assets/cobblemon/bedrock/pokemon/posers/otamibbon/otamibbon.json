@@ -16,7 +16,11 @@
       "isBattle": true,
       "animations": [
         "q.look('head')",
-        "q.bedrock('otamibbon', 'battle_idle')"
+        "q.bedrock('otamibbon', 'battle_idle')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('otamibbon', 'hold_item')"
+        }
       ],
       "transformTicks": 10,
       "quirks": [
@@ -29,7 +33,11 @@
       "isBattle": false,
       "animations": [
         "q.look('head')",
-        "q.bedrock('otamibbon', 'ground_idle')"
+        "q.bedrock('otamibbon', 'ground_idle')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('otamibbon', 'hold_item')"
+        }
       ],
       "transformTicks": 10,
       "quirks": [
@@ -41,7 +49,11 @@
       "poseTypes": ["WALK","SWIM"],
       "animations": [
         "q.look('head')",
-        "q.bedrock('otamibbon', 'ground_walk')"
+        "q.bedrock('otamibbon', 'ground_walk')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('otamibbon', 'hold_item')"
+        }
       ],
       "transformTicks": 10,
       "quirks": [
@@ -55,7 +67,11 @@
           "cry": "q.bedrock_stateful('dummy', 'cry')"
           },
       "animations": [
-        "q.bedrock('otamibbon', 'sleep')"
+        "q.bedrock('otamibbon', 'sleep')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('otamibbon', 'hold_item')"
+        }
       ],
       "transformTicks": 10
     },
@@ -63,7 +79,11 @@
       "poseTypes": ["SHOULDER_LEFT"],
       "animations": [
         "q.look('head')",
-        "q.bedrock('otamibbon', 'shoulder_left')"
+        "q.bedrock('otamibbon', 'shoulder_left')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('otamibbon', 'hold_item')"
+        }
         ],
       "quirks": [
         "q.bedrock_quirk('otamibbon', 'blink')"
@@ -73,7 +93,11 @@
       "poseTypes": ["SHOULDER_RIGHT"],
       "animations": [
         "q.look('head')",
-        "q.bedrock('otamibbon', 'shoulder_right')"
+        "q.bedrock('otamibbon', 'shoulder_right')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('otamibbon', 'hold_item')"
+        }
       ],
       "quirks": [
         "q.bedrock_quirk('otamibbon', 'blink')"

@@ -161,7 +161,7 @@
 				"nose_middle2": {
 					"rotation": ["math.sin(q.anim_time*90*1-100)*3", 0, 0]
 				},
-				"ring_upper": {
+				"slime_upper": {
 					"scale": [0.9, 1, 0.9]
 				}
 			}
@@ -1313,7 +1313,7 @@
 						}
 					}
 				},
-				"ring_upper": {
+				"slime_upper": {
 					"scale": 0.9
 				},
 				"stack": {
@@ -1517,7 +1517,7 @@
 				"nose_middle2": {
 					"rotation": ["math.sin(q.anim_time*90*1-100)*3", 0, 0]
 				},
-				"ring_upper": {
+				"slime_upper": {
 					"scale": [0.9, 1, 0.9]
 				}
 			}
@@ -1607,11 +1607,11 @@
 				"nose_middle2": {
 					"rotation": ["math.sin(q.anim_time*90*1-80)*2", 0, 0]
 				},
-				"ring_lower": {
+				"slime_lower": {
 					"rotation": [-2.5, 0, 0],
 					"position": [0, 0.25, 0]
 				},
-				"tail": {
+				"slime_back": {
 					"rotation": [-12.5, 0, 0]
 				}
 			}
@@ -2397,7 +2397,7 @@
 				"nose_lower": {
 					"scale": 0
 				},
-				"ring_lower": {
+				"slime_lower": {
 					"scale": 0
 				},
 				"eyelid_left_upper": {
@@ -2486,7 +2486,7 @@
 				"nose_lower": {
 					"scale": 0
 				},
-				"ring_lower": {
+				"slime_lower": {
 					"scale": 0
 				},
 				"eyelid_left_upper": {
@@ -5904,7 +5904,7 @@
 						"1.125": [0.06544, 0, 0]
 					}
 				},
-				"ring_upper": {
+				"slime_upper": {
 					"scale": [0.9, 1, 0.9]
 				},
 				"stack": {
@@ -5923,7 +5923,7 @@
 						}
 					}
 				},
-				"tail": {
+				"slime_back": {
 					"rotation": {
 						"0.0": [0, 0, 0],
 						"0.3333": [22.5, 0, 0],
