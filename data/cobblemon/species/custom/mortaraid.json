@@ -147,6 +147,7 @@
       "54:waterspout",
 
       "egg:ancientpower",
+      "egg:yawn",
       "egg:avalanche",
       "egg:barrier",
       "egg:bite",
@@ -214,7 +215,6 @@
       "tm:waterpulse",
       "tm:endeavor",
       "tm:workup",
-      "tm:yawn",
       "tm:stoneedge",
       "tm:stealthrock",
       "tm:meteorbeam",
