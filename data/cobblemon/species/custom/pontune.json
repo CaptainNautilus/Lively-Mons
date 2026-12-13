@@ -173,6 +173,7 @@
     ]
   },
   "moves": [
+    "1:triattack",
     "1:bubble",
     "1:supersonic",
     "1:sing",
@@ -198,6 +199,7 @@
     "egg:soak",
     "egg:suckerpunch",
     "egg:waterpulse",
+    "tm:triattack",
     "tm:agility",
     "tm:amnesia",
     "tm:aquatail",
