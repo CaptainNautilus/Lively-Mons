@@ -347,7 +347,7 @@
         },
         {
             "id": "budabon-12",
-            "pokemon": "budabon lumoran",
+            "pokemon": "budabon galarian lumoran",
             "presets": [
                 "natural",
                 "wild"
@@ -403,7 +403,7 @@
         },
         {
             "id": "budabon-14",
-            "pokemon": "budabon alatian",
+            "pokemon": "budabon hoennian alatian",
             "presets": [
                 "natural",
                 "wild"
