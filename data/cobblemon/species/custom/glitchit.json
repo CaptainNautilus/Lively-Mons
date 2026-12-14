@@ -97,6 +97,7 @@
       ]
     },
     "resting": {
+      "canSleep": true,
       "times": [
         "any"
       ],

@@ -100,8 +100,9 @@
       "sleep": {
         "poseTypes": ["SLEEP"],
         "animations": ["q.bedrock('sajonin', 'sleep')"],
-        "quirks": [
-        ]
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
       }
     }
   }  

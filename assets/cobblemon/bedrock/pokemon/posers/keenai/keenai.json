@@ -44,7 +44,9 @@
       "sleep": {
         "poseTypes": ["SLEEP"],
         "animations": ["q.bedrock('keenai', 'sleep')"],
-        "quirks": []
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
       },
       "shoulder_left": {
       "poseTypes": ["SHOULDER_LEFT"],

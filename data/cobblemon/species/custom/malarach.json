@@ -94,6 +94,7 @@
       "willFlee": false
     },
     "resting": {
+      "canSleep": true,
       "times": [
         "any"
       ],

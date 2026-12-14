@@ -29,7 +29,10 @@
       },
       "sleep": {
         "poseTypes": ["SLEEP"],
-        "animations": ["q.bedrock('pokokari', 'sleep')"]
+        "animations": ["q.bedrock('pokokari', 'sleep')"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
       },
       "shoulder_left": {
       "poseTypes": ["SHOULDER_LEFT"],

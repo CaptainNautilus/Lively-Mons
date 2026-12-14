@@ -114,6 +114,7 @@
       }
     },
     "resting": {
+      "canSleep": true,
       "times": [
         "day"
       ],

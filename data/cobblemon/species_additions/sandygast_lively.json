@@ -57,6 +57,7 @@
       "willFlee": false
     },
     "resting": {
+      "canSleep": true,
       "times": [
         "day"
       ],

@@ -65,7 +65,10 @@
           "poseName": "sleeping",
           "transformTicks": 10,
           "poseTypes": [ "SLEEP" ],
-          "animations": [ "bedrock(dollamb, sleep)"]
+          "animations": [ "bedrock(dollamb, sleep)"],
+          "namedAnimations": {
+            "cry": "q.bedrock_stateful('dummy', 'cry')"
+          }
       }
     }
   }

@@ -67,8 +67,10 @@
             "poseName": "sleeping",
             "transformTicks": 10,
             "poseTypes": [ "SLEEP" ],
-            "animations": [
-              "bedrock(solarica, sleep)"]
+            "animations": ["bedrock(solarica, sleep)"],
+            "namedAnimations": {
+              "cry": "q.bedrock_stateful('dummy', 'cry')"
+            }
         }
       }
     }

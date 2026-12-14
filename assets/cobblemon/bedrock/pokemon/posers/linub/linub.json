@@ -34,7 +34,10 @@
       },
       "sleep": {
         "poseTypes": ["SLEEP"],
-        "animations": ["q.bedrock('linub', 'sleep')"]
+        "animations": ["q.bedrock('linub', 'sleep')"],
+        "namedAnimations": {
+          "cry": "q.bedrock_stateful('dummy', 'cry')"
+        }
       }
     }
   }  

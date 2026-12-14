@@ -89,8 +89,9 @@
       "sleep": {
         "poseTypes": ["SLEEP"],
         "animations": ["q.bedrock('heracrosspaldea', 'sleep')"],
-        "quirks": [
-        ]
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
       }
     }
   }

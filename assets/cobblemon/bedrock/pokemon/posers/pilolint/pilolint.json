@@ -94,7 +94,10 @@
       "quirks": [
         "q.bedrock_quirk('pilolint', 'blink')",
         "q.bedrock_quirk('pilolint', 'quirk_nose')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
     }
   }
 }
