@@ -223,18 +223,14 @@
   "evolutions": [
     {
       "id": "buoybit_pontune",
-      "variant": "level_up",
+      "variant": "item_interact",
       "result": "pontune",
       "consumeHeldItem": false,
       "learnableMoves": [
         "brine"
       ],
-      "requirements": [
-        {
-          "variant": "level",
-          "minLevel": 27
-        }
-      ]
+      "requirements": [],
+      "requiredContext": "cobblemon:water_stone"
     }
   ]
 }

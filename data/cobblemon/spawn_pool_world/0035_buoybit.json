@@ -13,7 +13,7 @@
             "spawnablePositionType": "surface",
             "bucket": "common",
             "level": "3-28",
-            "weight": 9.0,
+            "weight": 9.5,
             "weightMultiplier": {
                 "multiplier": 2.0,
                 "condition": {
@@ -41,7 +41,7 @@
             "spawnablePositionType": "fishing",
             "bucket": "common",
             "level": "3-28",
-            "weight": 90.0,
+            "weight": 95.0,
             "weightMultiplier": {
                 "multiplier": 0.6,
                 "condition": {
@@ -74,7 +74,7 @@
             "spawnablePositionType": "surface",
             "bucket": "common",
             "level": "3-28",
-            "weight": 9.0,
+            "weight": 9.5,
             "weightMultiplier": {
                 "multiplier": 2.0,
                 "condition": {
@@ -104,7 +104,7 @@
             "spawnablePositionType": "fishing",
             "bucket": "common",
             "level": "3-28",
-            "weight": 90.0,
+            "weight": 95.0,
             "weightMultiplier": {
                 "multiplier": 0.6,
                 "condition": {
