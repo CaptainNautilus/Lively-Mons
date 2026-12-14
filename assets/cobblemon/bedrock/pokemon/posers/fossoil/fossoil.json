@@ -133,7 +133,8 @@
         "faint": "q.bedrock_primary('fossoil', 'faint_water', q.curve('one'))",
         "recoil": "q.bedrock_stateful('fossoil', 'recoil_water')"
       },
-      "animations": ["q.pitch_tilt('body')", 
+      "animations": [
+        "q.pitch_tilt('body', 0.22)", 
         "q.look('head')",
         "q.bedrock('fossoil', 'water_idle')"],
       "quirks": [
@@ -147,7 +148,8 @@
         "faint": "q.bedrock_primary('fossoil', 'faint_water', q.curve('one'))",
         "recoil": "q.bedrock_stateful('fossoil', 'recoil_water')"
       },
-      "animations": ["q.pitch_tilt('body')", 
+      "animations": [
+        "q.pitch_tilt('body', 0.22)", 
         "q.look('head')",
         "q.bedrock('fossoil', 'water_swim')"
     ],

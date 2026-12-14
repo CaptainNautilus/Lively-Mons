@@ -68,7 +68,8 @@
       "poseTypes": ["SWIM", "WALK", "NONE"],
       "isTouchingWater": true,
       "condition": "!q.in_air",
-      "animations": ["q.pitch_tilt('body')", 
+      "animations": [
+        "q.pitch_tilt('body', 0.22)", 
         "q.look('head')",
         "q.bedrock('petrolisk', 'water_swim')",
         {
@@ -215,7 +216,8 @@
       "poseTypes": ["FLOAT", "STAND"],
       "isTouchingWater": true,
       "condition": "!q.in_air",
-      "animations": ["q.pitch_tilt('body')", 
+      "animations": [
+        "q.pitch_tilt('body', 0.22)", 
         "q.look('head')",
         "q.bedrock('petrolisk', 'water_idle')"
       ],
