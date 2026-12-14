@@ -24,11 +24,9 @@
           }
       },
       "condition": {
-          "minSkyLight": 0,
-          "maxSkyLight": 7,
-          "biomes": [
-              "#cobblemon:is_dripstone"
-          ]
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "fmm_lunar_event": "blood_moon"
       },
       "herdablePokemon": [
         {
