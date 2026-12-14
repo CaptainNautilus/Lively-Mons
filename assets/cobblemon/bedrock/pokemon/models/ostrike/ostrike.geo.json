@@ -683,8 +683,13 @@
 					]
 				},
 				{
-					"name": "head",
+					"name": "head_ai",
 					"parent": "neck5",
+					"pivot": [0, 41, -1]
+				},
+				{
+					"name": "head",
+					"parent": "head_ai",
 					"pivot": [0, 42.5, -1],
 					"cubes": [
 						{"origin": [-2, 40.5, -3], "size": [4, 4, 4], "uv": [32, 40]},

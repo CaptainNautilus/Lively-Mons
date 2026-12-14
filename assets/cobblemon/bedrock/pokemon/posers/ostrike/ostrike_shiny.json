@@ -26,22 +26,19 @@
       "isBattle": true,
       "condition": "q.has_entity ? !q.in_air : 1.0",
       "animations": [
-        "q.look('head')",
+        "q.look('head_ai')",
         "q.bedrock('ostrike', 'battle_idle')"
       ],
       "quirks": [
         "q.bedrock_quirk('ostrike', 'blink')"
-      ],
-      "namedAnimations": {
-        "cry": "q.bedrock_stateful('ostrike', 'battle_cry', q.curve('symmetrical_wide'))"
-      }
+      ]
     },
     "standing": {
       "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
       "isBattle": false,
       "condition": "q.has_entity ? !q.in_air : 1.0",
       "animations": [
-        "q.look('head')",
+        "q.look('head_ai')",
         "q.bedrock('ostrike', 'ground_idle')",
         {
           "condition": "q.is_ridden",
@@ -61,7 +58,7 @@
       "poseTypes": ["WALK","STAND", "NONE"],
       "condition": "q.has_entity ? q.in_air && q.is_ridden : 0.0",
       "animations": [
-        "q.look('head')", 
+        "q.look('head_ai')", 
         "q.bedrock('ostrike', 'ride_jump')",
         "q.bedrock('ostrike_shiny', 'ground_run')",
         "q.bedrock('ostrike', 'wheel_spin')",
@@ -77,7 +74,7 @@
       "poseTypes": ["WALK"],
       "condition": "q.has_entity ? !q.in_air && !q.is_sprinting : 1.0",
       "animations": [
-        "q.look('head')",
+        "q.look('head_ai')",
         "q.bedrock('ostrike', 'ground_walk')",
         {
           "condition": "q.is_ridden",
@@ -96,7 +93,7 @@
       "poseTypes": ["WALK", "SWIM"],
       "condition": "q.has_entity ? !q.in_air && q.is_sprinting : 0.0",
       "animations": [
-        "q.look('head')",
+        "q.look('head_ai')",
         "q.bedrock('ostrike_shiny', 'ground_run')",
         "q.bedrock('ostrike', 'wheel_spin')",
         "q.bedrock('ostrike', 'wheel_crackle')",
