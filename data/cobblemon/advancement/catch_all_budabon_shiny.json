@@ -14,7 +14,7 @@
 		},
 		"frame": "challenge"
 	},
-	"parent": "cobblemon:catch_all_budabon_including_fakemon",
+	"parent": "cobblemon:catch_all_budabon",
 	"criteria": {
 		"kantonian": {
 			"trigger": "cobblemon:aspects_collected",
@@ -85,41 +85,6 @@
 				"species": "cobblemon:budabon",
 				"aspects": ["paldean", "shiny"]
 			}
-		},
-		"sanrosan": {
-			"trigger": "cobblemon:aspects_collected",
-			"conditions": {
-				"species": "cobblemon:budabon",
-				"aspects": ["sanrosan", "shiny"]
-			}
-		},
-		"laser": {
-			"trigger": "cobblemon:aspects_collected",
-			"conditions": {
-				"species": "cobblemon:budabon",
-				"aspects": ["lush", "shiny"]
-			}
-		},
-		"alatian": {
-			"trigger": "cobblemon:aspects_collected",
-			"conditions": {
-				"species": "cobblemon:budabon",
-				"aspects": ["alatian", "shiny"]
-			}
-		},
-		"lumoran": {
-			"trigger": "cobblemon:aspects_collected",
-			"conditions": {
-				"species": "cobblemon:budabon",
-				"aspects": ["lumoran", "shiny"]
-			}
-		},
-		"jetian": {
-			"trigger": "cobblemon:aspects_collected",
-			"conditions": {
-				"species": "cobblemon:budabon",
-				"aspects": ["jetian", "shiny"]
-			}
 		}
 	},
 	"requirements": [
@@ -132,12 +97,7 @@
 		["alolan"],
 		["galarian"],
 		["hisuian"],
-		["paldean"],
-		["sanrosan"],
-		["laser"],
-		["alatian"],
-		["lumoran"],
-		["jetian"]
+		["paldean"]
 	],
   "rewards": {
     "experience": 1000
