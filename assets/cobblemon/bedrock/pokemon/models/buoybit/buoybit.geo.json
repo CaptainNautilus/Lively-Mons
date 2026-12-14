@@ -58,8 +58,13 @@
 					]
 				},
 				{
-					"name": "waist",
+					"name": "waist_ai",
 					"parent": "torso",
+					"pivot": [0, 4.5, 0]
+				},
+				{
+					"name": "waist",
+					"parent": "waist_ai",
 					"pivot": [0, 4.5, 0],
 					"rotation": [-12.5, 0, 0],
 					"cubes": [
