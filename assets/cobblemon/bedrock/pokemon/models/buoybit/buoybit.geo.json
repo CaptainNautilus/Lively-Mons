@@ -114,6 +114,14 @@
 					]
 				},
 				{
+					"name": "mouth_open_small",
+					"parent": "lips",
+					"pivot": [0, 2.75, -4.9],
+					"cubes": [
+						{"origin": [-0.5, 3.25, -4.91], "size": [1, 1, 0], "uv": [13, 33]}
+					]
+				},
+				{
 					"name": "torso_back",
 					"parent": "waist",
 					"pivot": [0, 7, 0.75],

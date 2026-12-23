@@ -6,7 +6,8 @@
   "rootBone": "buoybit",
   "animations": {
     "faint": "q.bedrock_primary('buoybit', 'ground_faint', q.curve('one'))",
-    "recoil": "q.bedrock_stateful('buoybit', 'recoil')"
+    "recoil": "q.bedrock_stateful('buoybit', 'recoil')",
+    "cry": "q.bedrock_stateful('buoybit', 'cry')"
   },
   "poses": {
     "battle-standing": {

@@ -230,7 +230,6 @@
             "pokemon.piochio.quirk8": {
                 "sounds": ["cobblemon:pokemon/piochio/piochio_quirk8"]
             },
-
     "pokemon.thunkoo.cry": {
         "sounds": ["cobblemon:pokemon/thunkoo/thunkoo_cry"]
     },
@@ -318,6 +317,20 @@
     "pokemon.torqueron.cry": {
         "sounds": ["cobblemon:pokemon/torqueron/torqueron_cry"]
     },
+    "pokemon.buoybit.cry": {
+        "sounds": ["cobblemon:pokemon/buoybit/buoybit_cry"]
+    },
+    "pokemon.pontune.cry": {
+        "sounds": ["cobblemon:pokemon/pontune/pontune_cry"]
+    },
+    "pokemon.mucullos.cry": {
+        "sounds": ["cobblemon:pokemon/mucullos/mucullos_cry"]
+    },
+    "pokemon.muccudon.cry": {
+        "sounds": ["cobblemon:pokemon/muccudon/muccudon_cry"]
+    },
+
+
 
     "move.mist.actor.shroud": {
         "sounds": ["cobblemon:move/fallout/fallout_actorshroud"]
