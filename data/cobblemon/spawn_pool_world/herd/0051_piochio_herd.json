@@ -102,6 +102,7 @@
     {
       "id": "piochio-herd-3",
       "presets": [
+        "natural",
         "redstone"
       ],
       "type": "pokemon-herd",

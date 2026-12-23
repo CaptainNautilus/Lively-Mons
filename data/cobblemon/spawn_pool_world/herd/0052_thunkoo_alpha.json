@@ -118,6 +118,7 @@
     {
       "id": "thunkoo-alpha-3",
       "presets": [
+        "natural",
         "redstone"
       ],
       "type": "pokemon-herd",

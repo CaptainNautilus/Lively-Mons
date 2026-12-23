@@ -630,7 +630,7 @@
       },
       "herdablePokemon": [
         {
-          "pokemon": "budabon lush held_item=cobblemon:grass_gem alpha=true",
+          "pokemon": "budabon lush_cave_forme=true held_item=cobblemon:grass_gem alpha=true",
           "weight": 30.0,
           "levelRange": "1-100",
           "maxTimes": 1,
@@ -638,7 +638,7 @@
           "isFollower": false
         },
         {
-          "pokemon": "budabon lush",
+          "pokemon": "budabon lush_cave_forme=true",
           "weight": 80.0,
           "levelRange": "19-38",
           "levelRangeOffset": "-3-3",

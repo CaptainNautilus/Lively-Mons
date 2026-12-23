@@ -3,20 +3,20 @@
     "order": 12,
     "variations": [
       {
-        "aspects": [ "lush"],
+        "aspects": [ "lush_cave_forme"],
         "poser": "cobblemon:budabon_laser",
         "model": "cobblemon:budabon_laser.geo",
         "texture": "cobblemon:textures/pokemon/budabon/budabon_laser.png",
         "layers": []
       },
       {
-        "aspects": [ "shiny", "lush" ],
+        "aspects": [ "shiny", "lush_cave_forme" ],
         "texture": "cobblemon:textures/pokemon/budabon/budabon_laser_shiny.png",
         "layers":[]
       },
       {
         "aspects": [
-          "alpha_eyes", "lush" 
+          "alpha_eyes", "lush_cave_forme" 
         ],
         "layers": [
           {

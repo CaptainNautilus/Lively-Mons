@@ -76,6 +76,7 @@
             "id": "thunkoo-3",
             "pokemon": "thunkoo",
             "presets": [
+                "natural",
                 "redstone"
             ],
             "type": "pokemon",

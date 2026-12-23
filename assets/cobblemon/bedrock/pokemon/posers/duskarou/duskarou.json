@@ -10,19 +10,8 @@
     "recoil": "q.bedrock_stateful('duskarou', 'recoil')"
   },
   "poses": {
-        "battle-standing": {
-      "poseTypes": ["STAND"],
-      "isBattle": true,
-      "animations": ["q.pitch_tilt('body')", 
-        "q.look('head')",
-        "q.bedrock('duskarou', 'battle_idle')"],
-      "quirks": [
-        "q.bedrock_quirk('duskarou', 'blink')"
-      ]
-    },
     "standing": {
       "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE", "HOVER"],
-      "isBattle": false,
       "animations": ["q.pitch_tilt('body')", 
         "q.look('head')",
         "q.bedrock('duskarou', 'ground_idle')"

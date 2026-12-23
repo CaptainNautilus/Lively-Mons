@@ -21,7 +21,7 @@
         "q.bedrock_quirk('voltite', 'blink')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('voltite', 'battle_cry', q.curve('symmetrical_wide'))"
+        "cry": "q.bedrock_stateful('voltite', 'battle_cry', q.curve('symmetrical_wide'))"
       }
     },
     "standing": {

@@ -21,34 +21,9 @@
     "recoil": "q.bedrock_stateful('xenoster', 'recoil')"
   },
   "poses": {
-    "battle-standing": {
-      "poseTypes": ["STAND"],
-      "isBattle": true,
-      "animations": ["q.pitch_tilt('body', 0.22)", 
-        "q.look('eye')",
-        "q.look('eye_back_left')",
-        "q.look('eye_back_right')",
-        "q.look('eye_front_left')",
-        "q.look('eye_front_right')",
-        "q.bedrock('xenoster', 'air_idle')", 
-        "q.bedrock('xenoster', 'leg_spin')",
-        {
-          "condition": "q.is_ridden",
-          "animation": "q.bedrock('xenoster', 'ride_air_fly')"
-        }
-      ],
-      "quirks": [
-        "q.bedrock_quirk('xenoster', 'blink')",
-        "q.bedrock_quirk('xenoster', 'blink2')",
-        "q.bedrock_quirk('xenoster', 'blink3')",
-        "q.bedrock_quirk('xenoster', 'blink4')",
-        "q.bedrock_quirk('xenoster', 'blink5')"
-      ]
-    },
     "standing": {
       "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE", "HOVER", "FLOAT"],
-      "isBattle": false,
-      "animations": ["q.pitch_tilt('body', 0.22)", 
+      "animations": [
         "q.look('eye')",
         "q.look('eye_back_left')",
         "q.look('eye_back_right')",

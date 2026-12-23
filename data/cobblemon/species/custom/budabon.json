@@ -15,7 +15,7 @@
       "sanrosan",
       "alatian",
       "lumoran",
-      "lush",
+      "lush_cave_forme",
       "jetian",
       "bloodmoon"
     ],
@@ -544,7 +544,7 @@
      "cobblemon.species.budabon_laser.desc"
    ],
    "aspects": [
-     "lush"
+     "lush_cave_forme"
    ],
    "abilities": [
      "magicguard"

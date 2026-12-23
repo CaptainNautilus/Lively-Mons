@@ -76,6 +76,7 @@
             "id": "piochio-3",
             "pokemon": "piochio",
             "presets": [
+                "natural",
                 "redstone"
             ],
             "type": "pokemon",

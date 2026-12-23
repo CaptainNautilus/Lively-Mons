@@ -82,7 +82,9 @@
       },
       "anticondition": {
         "biomes": [
-            "#cobblemon:is_arid"
+            "#cobblemon:is_arid",
+            "#cobblemon:is_summer",
+            "#cobblemon:is_spring"
         ]
       },
       "herdablePokemon": [
