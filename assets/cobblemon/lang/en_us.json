@@ -332,6 +332,9 @@
     "cobblemon.ability.lithophonic": "Lithophonic",
     "cobblemon.ability.lithophonic.desc": "Sound-based moves become Rock-type moves.",
 
+    "cobblemon.ability.brainfreeze": "Brain Freeze",
+    "cobblemon.ability.brainfreeze.desc": "Ice-type attacks are super-effective against Psychic-type Pokémon, and gain a chance to lower the target's Spa by 1 stage.",
+
 
 
     "cobblemon.move.aerialdance": "Aerial Dance",
