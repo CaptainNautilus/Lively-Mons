@@ -28,10 +28,10 @@
   ],
   "baseStats": {
     "hp": 111,
-    "attack": 92,
-    "defence": 83,
-    "special_attack": 82,
-    "special_defence": 68,
+    "attack": 68,
+    "defence": 82,
+    "special_attack": 83,
+    "special_defence": 92,
     "speed": 39
   },
   "evYield": {
@@ -146,6 +146,7 @@
     "egg:swallow",
     "egg:trumpcard",
     "egg:yawn",
+    "egg:mortalspin",
     "tm:amnesia",
     "tm:ancientpower",
     "tm:blizzard",
@@ -202,7 +203,9 @@
     "tm:toxic",
     "tm:toxicspikes",
     "tm:venomdrench",
-    "tm:venoshock"
+    "tm:venoshock",
+    "tm:scald",
+    "tm:spikes"
   ],
   "preEvolution": "mucullos",
   "evolutions": [],
@@ -221,10 +224,10 @@
       ],
       "baseStats": {
         "hp": 111,
-        "attack": 68,
-        "defence": 82,
-        "special_attack": 83,
-        "special_defence": 92,
+        "attack": 92,
+        "defence": 83,
+        "special_attack": 82,
+        "special_defence": 68,
         "speed": 39
       },
       "pokedex": [
