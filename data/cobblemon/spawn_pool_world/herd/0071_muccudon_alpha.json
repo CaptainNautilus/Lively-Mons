@@ -10,7 +10,7 @@
       ],
       "type": "pokemon-herd",
       "bucket": "boss",
-      "spawnablePositionType": "grounded",
+      "spawnablePositionType": "seafloor",
       "maxHerdSize": 4,
       "levelRange": "28-100",
       "weight": 100.0,
@@ -22,6 +22,11 @@
           "#cobblemon:is_ocean"
         ],
         "minZ": 0
+      },
+      "anticondition": {
+        "biomes": [
+            "#cobblemon:is_cold"
+        ]
       },
       "herdablePokemon": [
         {
@@ -108,7 +113,7 @@
       ],
       "type": "pokemon-herd",
       "bucket": "boss",
-      "spawnablePositionType": "grounded",
+      "spawnablePositionType": "seafloor",
       "maxHerdSize": 4,
       "levelRange": "28-100",
       "weight": 100.0,
@@ -120,6 +125,11 @@
           "#cobblemon:is_ocean"
         ],
         "maxZ": 0
+      },
+      "anticondition": {
+        "biomes": [
+            "#cobblemon:is_warm_ocean"
+        ]
       },
       "herdablePokemon": [
         {
