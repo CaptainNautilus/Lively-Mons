@@ -703,7 +703,7 @@
 			},
 			"sound_effects": {
 				"0.0417": {
-					"effect": "pokemon.gastrodon.cry"
+					"effect": "pokemon.muccudon.cry"
 				}
 			}
 		},
@@ -7920,27 +7920,15 @@
 				"mouth_closed": {
 					"position": {
 						"0.0": [0, 0, 0],
-						"1.125": {
-							"pre": [0, 0, 0],
-							"post": [0, 0, 1]
-						},
-						"2.0": {
-							"pre": [0, 0, 1],
-							"post": [0, 0, 0]
-						}
+						"1.125": {"pre": [0, 0, 0], "post": [0, 0, 1]},
+						"2.0": {"pre": [0, 0, 1], "post": [0, 0, 0]}
 					}
 				},
 				"mouth_open": {
 					"position": {
 						"0.0": [0, 0, 0],
-						"1.125": {
-							"pre": [0, 0, 0],
-							"post": [0, 0, -0.1]
-						},
-						"2.0": {
-							"pre": [0, 0, -0.1],
-							"post": [0, 0, 0]
-						}
+						"1.125": {"pre": [0, 0, 0], "post": [0, 0, -0.1]},
+						"2.0": {"pre": [0, 0, -0.1], "post": [0, 0, 0]}
 					}
 				},
 				"horn_right": {
@@ -8286,7 +8274,7 @@
 			},
 			"sound_effects": {
 				"1.1667": {
-					"effect": "pokemon.gastrodon.cry"
+					"effect": "pokemon.muccudon.cry"
 				}
 			}
 		},

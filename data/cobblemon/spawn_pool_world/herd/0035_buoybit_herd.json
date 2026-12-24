@@ -17,7 +17,6 @@
         "canSeeSky": true,
         "biomes": [
           "#cobblemon:is_coast",
-          "#cobblemon:is_freshwater",
           "#cobblemon:is_ocean"
         ]
       },
@@ -64,7 +63,6 @@
         "maxSkyLight": 15,
         "biomes": [
           "#cobblemon:is_coast",
-          "#cobblemon:is_freshwater",
           "#cobblemon:is_ocean"
         ]
       },

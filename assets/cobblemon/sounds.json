@@ -329,6 +329,15 @@
     "pokemon.muccudon.cry": {
         "sounds": ["cobblemon:pokemon/muccudon/muccudon_cry"]
     },
+    "pokemon.otamibbon.cry": {
+        "sounds": ["cobblemon:pokemon/otamibbon/otamibbon_cry"]
+    },
+    "pokemon.flopsicle.cry": {
+        "sounds": ["cobblemon:pokemon/flopsicle/flopsicle_cry"]
+    },
+    "pokemon.scoopreme.cry": {
+        "sounds": ["cobblemon:pokemon/scoopreme/scoopreme_cry"]
+    },
 
 
 
