@@ -3,7 +3,7 @@
     onAllyBasePower(basePower, attacker, defender, move) {
       if (move.flags['sound']) {
         this.debug("Harmonic Backing boost");
-        return this.chainModify(1.5);
+        return this.chainModify(1.25);
       }
     },
     flags: {},
