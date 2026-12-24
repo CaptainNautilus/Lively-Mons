@@ -126,6 +126,7 @@
     "egg:autotomize",
     "egg:iciclecrash",
     "egg:recover",
+    "egg:rapidspin",
     "tm:amnesia",
     "tm:attract",
     "tm:blizzard",
