@@ -3,30 +3,28 @@
     "order": 1,
     "variations": [
       {
-        "aspects": [ "sanrosan"],
+        "aspects": ["sanrosan"],
         "poser": "cobblemon:tropiussanrosa",
         "model": "cobblemon:tropiussanrosa.geo",
         "texture": "cobblemon:textures/pokemon/tropiussanrosa/tropiussanrosa.png",
         "layers": []
       },
       {
-        "aspects": [ "shiny", "sanrosan" ],
+        "aspects": ["shiny", "sanrosan"],
         "texture": "cobblemon:textures/pokemon/tropiussanrosa/tropiussanrosa_shiny.png",
         "layers":[]
-    },
-    {
-      "aspects": ["sanrosan", "cosmetic_item-glow_berries"],
-      "layers": [
-        {
-          "emissive": true,
-          "texture": "cobblemon:textures/pokemon/tropiussanrosa/tropiussanrosa_christmas.png"
-        }
-      ]
-    },
+      },
       {
-        "aspects": [
-          "sanrosan", "alpha_eyes"
-        ],
+        "aspects": ["sanrosan", "cosmetic_item-soothe_bell"],
+        "layers": [
+          {
+            "emissive": true,
+            "texture": "cobblemon:textures/pokemon/tropiussanrosa/tropiussanrosa_christmas.png"
+          }
+        ]
+      },
+      {
+        "aspects": ["sanrosan", "alpha_eyes"],
         "layers": [
           {
             "name": "alpha_eyes",

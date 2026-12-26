@@ -27,9 +27,15 @@
         ]
       },
       {
-        "aspects": [
-          "alpha_eyes"
-        ],
+        "aspects": ["cosmetic_item-soothe_bell"],
+        "layers": [
+          {
+            "texture": "cobblemon:textures/pokemon/nyenlives/nyenlives_christmas.png"
+          }
+        ]
+      },
+      {
+        "aspects": ["alpha_eyes"],
         "layers": [
           {
             "name": "alpha_eyes",

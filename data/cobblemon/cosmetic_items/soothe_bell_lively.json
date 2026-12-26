@@ -1,0 +1,12 @@
+{
+  "pokemon": [
+    "tropius sanrosan",
+    "nyenlives"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:soothe_bell",
+      "aspects": ["cosmetic_item-soothe_bell"]
+    }
+  ]
+}
